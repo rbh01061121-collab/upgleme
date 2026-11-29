@@ -1,0 +1,1560 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.classList.add('js');</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>업글미 UPGLE.ME · AI가 처음이어도 괜찮습니다</title>
+<meta name="description" content="AI가 처음이어도 괜찮습니다. 혼자서도 AI를 쓸 수 있게. AI 왕초보반 · 1인 사장님 AI·SNS 실전반, 왕초보 AI 1:1 클래스·코칭·기관 출강. 업글미 박유련입니다.">
+<meta name="theme-color" content="#B91C1C">
+<meta property="og:title" content="업글미 UPGLE.ME · AI가 처음이어도 괜찮습니다">
+<meta property="og:description" content="AI가 처음이어도 괜찮습니다. 혼자서도 AI를 쓸 수 있게. 내 수준에서 시작해 집에서도 혼자 할 수 있는 AI 수업, 업글미의 클래스·코칭·출강 안내.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23DC2626'/%3E%3Cg stroke='%23fff' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M8 23v-6'/%3E%3Cpath d='M15 23V12'/%3E%3Cpath d='M22 23V8'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>:root{
+  --navy-950:#4C0F12;
+  --navy-900:#5C1417;
+  --navy-800:#B91C1C;
+  --navy-700:#991B1B;
+  --sky:#EF4444;
+  --sky-soft:#DC2626;
+  --cobalt:#DC2626;
+  --cobalt-d:#B91C1C;
+  --green-900:#991B1B;
+  --green-800:#B91C1C;
+  --green-700:#DC2626;
+  --green-600:#B91C1C;
+  --sage:#EF4444;
+  --gold:#DC2626;
+  --gold-200:#FCA5A5;
+  --gold-300:#FEE2E2;
+  --cream:#FAF7F2;
+  --cream-2:#F8F5EE;
+  --ink:#1C1917;
+  --ink-2:#292524;
+  --body:#44403C;
+  --muted:#78716C;
+  --faint:#A8A29E;
+  --line:#E7E2D8;
+  --line-2:#D8D1C4;
+  --paper:#FFFFFF;
+  --bg:#FAF7F2;
+  /* 기존 마크업의 인라인 토큰 호환 */
+  --blue:#B91C1C;
+  --blue-d:#991B1B;
+  --blue-t:rgba(220,38,38,.10);
+  /* 주요 CTA — 선명한 레드/크림슨 */
+  --cta:#DC2626;
+  --cta-h:#991B1B;
+  --cta-l:#EF4444;
+  --cta-t:rgba(220,38,38,.12);
+  --wine-900:#2B1416;
+  --wine-950:#1C1917;
+  --r-s:6px;
+  --r-m:10px;
+  --r-l:14px;
+  --max:1160px;
+  --font:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Times New Roman",serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:92px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--cream);color:var(--body);font-family:var(--font);font-size:17px;line-height:1.85;letter-spacing:-.012em;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img,svg{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+h1,h2,h3,h4,p{margin:0}
+ul{margin:0;padding:0;list-style:none}
+:focus-visible{outline:2px solid var(--green-600);outline-offset:3px;border-radius:4px}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding-left:max(24px,env(safe-area-inset-left));padding-right:max(24px,env(safe-area-inset-right))}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.skip{position:absolute;left:16px;top:-60px;background:var(--green-800);color:var(--cream);padding:10px 16px;border-radius:var(--r-s);z-index:200;transition:top .2s}
+.skip:focus{top:12px}
+
+/* ---------- header ---------- */
+.hd{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.95);backdrop-filter:saturate(140%) blur(14px);-webkit-backdrop-filter:saturate(140%) blur(14px);border-bottom:1px solid var(--line);transition:box-shadow .25s}
+.hd.is-stuck{box-shadow:0 12px 34px rgba(28,25,23,.09)}
+.hd-in{display:flex;align-items:center;gap:26px;height:76px}
+.brand{display:flex;align-items:center;gap:12px;flex:none}
+.brand-mark{width:36px;height:36px;border-radius:8px;background:var(--green-800);display:grid;place-items:center;flex:none;box-shadow:0 4px 12px rgba(28,25,23,.18)}
+.brand-mark svg{width:19px;height:19px}
+.brand b{font-size:20px;letter-spacing:-.035em;font-weight:800;line-height:1.05;color:var(--ink);display:block}
+.brand small{display:block;font-size:9px;letter-spacing:.26em;color:var(--gold);font-weight:700;margin-top:4px}
+.nav{display:flex;align-items:center;gap:2px;margin-left:auto}
+.nav a{position:relative;font-size:15px;font-weight:600;color:var(--body);padding:27px 12px 25px;white-space:nowrap;letter-spacing:-.02em;transition:color .18s}
+.nav a::after{content:"";position:absolute;left:12px;right:12px;bottom:-1px;height:2.5px;background:transparent;transition:background .18s}
+.nav a:hover{color:var(--green-800)}
+.nav a[aria-current="true"]{color:var(--green-800);font-weight:700}
+.nav a[aria-current="true"]::after{background:var(--gold)}
+.hd-cta{display:flex;gap:8px;margin-left:6px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;font-weight:700;border-radius:var(--r-s);padding:15px 25px;line-height:1.2;letter-spacing:-.012em;transition:background .18s,border-color .18s,color .18s,transform .16s,box-shadow .2s;white-space:nowrap;border:1px solid transparent;font-size:15.5px}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-primary{background:var(--cta);border-color:var(--cta);color:#FFFFFF;box-shadow:0 6px 16px rgba(220,38,38,.18)}
+.btn-primary:hover{background:var(--cta-h);border-color:var(--cta-h);transform:translateY(-1px);box-shadow:0 12px 24px rgba(153,27,27,.26)}
+.btn-ghost{background:#fff;color:var(--green-800);border-color:var(--line-2)}
+.btn-ghost:hover{border-color:var(--green-700);background:#fff;color:var(--green-900)}
+.btn-violet{background:var(--cta);border-color:var(--cta);color:#FFFFFF;box-shadow:0 6px 16px rgba(220,38,38,.16)}
+.btn-violet:hover{background:var(--cta-h);border-color:var(--cta-h);color:#FFFFFF;box-shadow:0 14px 28px rgba(153,27,27,.30)}
+.btn-sm{padding:11px 18px;font-size:14.5px}
+.hd-cta .btn{padding:11px 18px;font-size:14.5px}
+.burger{display:none;margin-left:auto;width:44px;height:44px;border-radius:var(--r-s);border:1px solid var(--line-2);background:#fff;place-items:center}
+.burger span{display:block;width:18px;height:1.5px;background:var(--green-800);border-radius:2px;position:relative}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0;width:18px;height:1.5px;background:var(--green-800);border-radius:2px}
+.burger span::before{top:-6px}.burger span::after{top:6px}
+@media (max-width:1040px){
+  .nav,.hd-cta{display:none}
+  .burger{display:grid}
+}
+
+/* mobile drawer */
+.drawer{position:fixed;inset:0;z-index:100;display:none}
+.drawer[data-open="true"]{display:block}
+.drawer-bg{position:absolute;inset:0;background:rgba(28,25,23,.42)}
+.drawer-panel{position:absolute;right:0;top:0;bottom:0;width:min(86vw,368px);background:var(--cream);padding:20px 22px 28px;display:flex;flex-direction:column;gap:0;animation:slideIn .26s ease;border-left:1px solid var(--line)}
+@keyframes slideIn{from{transform:translateX(20px);opacity:.7}to{transform:none;opacity:1}}
+.drawer-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px;padding-bottom:18px;border-bottom:1px solid var(--line-2)}
+.drawer-x{width:42px;height:42px;border-radius:var(--r-s);border:1px solid var(--line-2);display:grid;place-items:center;font-size:17px;line-height:1;color:var(--green-800);background:#fff}
+.drawer a.d-link{display:flex;align-items:center;justify-content:space-between;padding:17px 2px;font-size:16.5px;font-weight:700;color:var(--ink);border-bottom:1px solid var(--line);letter-spacing:-.02em}
+.drawer a.d-link i{font-style:normal;color:var(--gold);font-weight:400}
+.drawer .btn{margin-top:12px;width:100%}
+.drawer .d-small{margin-top:auto;padding-top:22px;font-size:12.5px;color:var(--muted);line-height:1.7}
+
+/* ---------- hero ---------- */
+.hero{position:relative;overflow:hidden;background:
+  radial-gradient(820px 600px at 94% -10%,rgba(220,38,38,.15) 0%,rgba(239,68,68,.05) 46%,transparent 72%),
+  radial-gradient(560px 420px at -8% 108%,rgba(220,38,38,.06) 0%,rgba(239,68,68,.02) 46%,transparent 70%),
+  linear-gradient(178deg,#FFFFFF 0%,#FCFAF6 46%,#FAF7F2 100%);
+  color:var(--body);min-height:min(calc(100svh - 76px),920px);
+  padding:clamp(34px,3.8vw,54px) 0 clamp(34px,3.8vw,50px)}
+.hero::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:linear-gradient(90deg,#991B1B 0%,#DC2626 44%,#EF4444 72%,rgba(239,68,68,.15) 100%)}
+.hero::after{content:"";position:absolute;right:-140px;top:-160px;width:460px;height:460px;border:1px solid rgba(153,27,27,.10);border-radius:50%;pointer-events:none}
+.hero-wrap{display:flex;flex-direction:column;justify-content:center;min-height:min(calc(100svh - 76px - 130px),790px)}
+.eyebrow{display:inline-flex;align-items:center;gap:12px;font-size:13.5px;font-weight:700;color:var(--cobalt);letter-spacing:.01em;position:relative;z-index:1}
+.eyebrow .rule{width:34px;height:2px;background:linear-gradient(90deg,var(--cobalt),var(--sky));display:block;flex:none;border-radius:2px}
+.hero h1{margin-top:18px;font-weight:800;letter-spacing:-.045em;max-width:1000px;position:relative;z-index:1}
+.hero h1 .h-line{display:block;font-size:clamp(22px,5vw,58px);line-height:1.16;letter-spacing:-.045em;font-weight:800;word-break:keep-all;color:var(--ink)}
+.hero h1 .h-line.em{color:var(--cobalt);margin-top:.06em}
+.hero-in{display:grid;grid-template-columns:minmax(0,1.04fr) minmax(0,.96fr);gap:clamp(26px,3.6vw,54px);align-items:start;margin-top:clamp(22px,2.4vw,32px);position:relative;z-index:1}
+.hero-copy{min-width:0}
+.hero .lede{margin-top:0;font-size:clamp(15.5px,1.3vw,17.5px);color:var(--body);max-width:34em;word-break:keep-all;line-height:1.8;position:relative;z-index:1}
+.hero .lede+.lede{margin-top:6px}
+.hero-caps{display:flex;flex-wrap:wrap;align-items:center;gap:12px 26px;margin-top:24px;position:relative;z-index:1}
+.hero-caps li{position:relative;display:inline-flex;align-items:center;gap:9px;font-size:14.5px;font-weight:700;color:var(--ink-2);word-break:keep-all}
+.hero-caps li+li::before{content:"";position:absolute;left:-14px;top:50%;width:1px;height:13px;background:var(--line-2);transform:translateY(-50%)}
+.hero-caps li svg{width:15px;height:15px;color:var(--cobalt);flex:none}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px;position:relative;z-index:1}
+.hero-cta .btn{padding:16px 28px;font-size:16.5px}
+.hero-cta .btn-primary{background:var(--cta);border-color:var(--cta);color:#fff;box-shadow:0 14px 30px rgba(220,38,38,.30)}
+.hero-cta .btn-primary:hover{background:var(--cta-h);border-color:var(--cta-h);color:#fff;box-shadow:0 18px 36px rgba(153,27,27,.36)}
+.hero-cta .btn-ghost{background:#fff;border-color:var(--line-2);color:var(--cobalt);box-shadow:0 2px 6px rgba(41,37,36,.05)}
+.hero-cta .btn-ghost:hover{background:#fff;border-color:var(--cobalt);color:var(--cobalt-d)}
+.hero-note{display:flex;align-items:center;gap:9px;margin-top:20px;font-size:13.5px;color:var(--muted);position:relative;z-index:1}
+.hero-note svg{width:15px;height:15px;flex:none;color:var(--cobalt)}
+/* 히어로 오른쪽 — 두 반 안내 카드 */
+.hero-side{display:grid;gap:14px;min-width:0}
+.hero-pick{position:relative;display:block;background:#fff;border:1px solid #E7E2D8;border-radius:12px;padding:22px 24px 20px;box-shadow:0 2px 4px rgba(41,37,36,.05),0 22px 44px rgba(153,27,27,.10);transition:transform .18s,box-shadow .22s,border-color .18s;overflow:hidden}
+.hero-pick::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:linear-gradient(90deg,#991B1B,#DC2626)}
+.hero-pick.b::before{background:linear-gradient(90deg,#DC2626,#EF4444)}
+.hero-pick:hover{transform:translateY(-3px);border-color:#D8D1C4;box-shadow:0 4px 8px rgba(41,37,36,.06),0 28px 54px rgba(153,27,27,.16)}
+.hero-pick .hp-label{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:800;letter-spacing:.01em;color:var(--green-600)}
+.hero-pick .hp-label::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--sky);flex:none}
+.hero-pick .hp-title{display:block;font-size:clamp(19px,1.7vw,22px);font-weight:800;letter-spacing:-.035em;line-height:1.36;color:var(--ink);margin-top:8px;word-break:keep-all}
+.hero-pick .hp-desc{display:block;font-size:14px;font-weight:500;color:var(--body);margin-top:5px;line-height:1.6;word-break:keep-all}
+.hero-pick .hp-go{display:flex;align-items:center;gap:6px;margin-top:14px;padding-top:12px;border-top:1px solid var(--line);font-size:13.5px;font-weight:800;color:var(--cobalt);word-break:keep-all}
+.hero-pick .hp-go svg{width:15px;height:15px;flex:none;color:var(--sky);margin-left:auto;transition:transform .18s}
+.hero-pick:hover .hp-go svg{transform:translateX(3px)}
+@media (max-width:980px){
+  .hero{min-height:0;padding:clamp(34px,5.4vw,52px) 0 clamp(38px,5vw,52px)}
+  .hero-wrap{min-height:0}
+  .hero-in{grid-template-columns:minmax(0,1fr);gap:26px;margin-top:26px}
+  .hero h1 .h-line{font-size:clamp(22px,4.4vw,40px)}
+  .hero .lede{max-width:none}
+}
+
+/* ---------- shared section ---------- */
+.sec{padding:clamp(58px,7vw,104px) 0}
+.sec-head{max-width:48em}
+.kicker{display:inline-flex;align-items:center;gap:12px;font-size:12px;font-weight:800;letter-spacing:.2em;color:var(--green-600);text-transform:uppercase}
+.kicker::before{content:"";width:22px;height:1.5px;background:var(--gold);flex:none}
+.sec-head h2{font-size:clamp(24px,3.4vw,42px);line-height:1.26;letter-spacing:-.042em;font-weight:800;margin-top:16px;color:var(--ink);text-wrap:balance;word-break:keep-all}
+.sec-head p{color:var(--body);margin-top:18px;word-break:keep-all;font-size:17px;line-height:1.85}
+
+/* ---------- START HERE ---------- */
+.start{background:
+  radial-gradient(720px 460px at 96% -16%,rgba(220,38,38,.07) 0%,rgba(239,68,68,.02) 46%,transparent 72%),
+  var(--cream);border-bottom:1px solid var(--line)}
+.start-head{margin-bottom:38px}
+.start-head h2{font-size:clamp(24px,3.5vw,42px);line-height:1.26;letter-spacing:-.042em;font-weight:800;margin-top:16px;color:var(--ink);text-wrap:balance;word-break:keep-all}
+.start-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.start-card{position:relative;display:flex;flex-direction:column;overflow:hidden;background:#fff;border:1px solid var(--line);border-radius:var(--r-m);padding:34px 30px 28px;box-shadow:0 1px 2px rgba(28,25,23,.04),0 16px 40px rgba(28,25,23,.06);transition:border-color .18s,box-shadow .24s,transform .18s}
+.start-card::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:#DC2626}
+.start-card.coral::before{background:#DC2626}
+.start-card.violet::before{background:#B91C1C}
+.start-card.green::before{background:#7F1D1D}
+.start-card:hover{border-color:var(--line-2);box-shadow:0 2px 4px rgba(28,25,23,.06),0 24px 52px rgba(28,25,23,.12);transform:translateY(-3px)}
+.start-card .idx{display:block;font-size:12px;font-weight:800;letter-spacing:.22em;color:var(--gold);font-variant-numeric:tabular-nums}
+.start-card .idx::after{content:"";display:block;width:30px;height:1px;background:var(--line-2);margin-top:14px}
+.start-card h3{margin-top:18px;font-size:21px;line-height:1.44;letter-spacing:-.032em;font-weight:800;color:var(--ink);word-break:keep-all}
+.start-card p{margin-top:12px;font-size:15.5px;line-height:1.8;color:var(--body);word-break:keep-all;flex:1}
+.start-card .go{display:inline-flex;align-items:center;gap:7px;margin-top:22px;padding-top:18px;border-top:1px solid var(--line);font-size:14.5px;font-weight:700;color:var(--green-800);word-break:keep-all;width:100%}
+.start-card .go svg{width:16px;height:16px;flex:none;color:var(--gold);transition:transform .18s;margin-left:auto}
+.start-card:hover .go svg{transform:translateX(3px)}
+@media (max-width:860px){.start-grid{grid-template-columns:minmax(0,1fr)}.start-card p{flex:none}}
+
+/* ---------- capability ---------- */
+.cap{background:var(--paper);padding-top:clamp(58px,7vw,104px);padding-bottom:clamp(58px,7vw,104px)}
+.cap-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:18px 40px;margin-bottom:40px}
+.cap-head h2{font-size:clamp(24px,3.4vw,42px);line-height:1.26;letter-spacing:-.042em;font-weight:800;margin-top:16px;color:var(--ink);text-wrap:balance;word-break:keep-all}
+.cap-head p{font-size:15.5px;color:var(--body);max-width:27em;word-break:keep-all;line-height:1.8;padding-bottom:4px}
+.can-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.can-card{position:relative;overflow:hidden;border:1px solid var(--line);border-radius:var(--r-m);padding:32px 30px 34px;background:#fff;box-shadow:0 1px 2px rgba(28,25,23,.04),0 14px 34px rgba(28,25,23,.05);transition:border-color .18s,box-shadow .22s,transform .18s}
+.can-card::before{content:"";position:absolute;left:30px;top:0;width:44px;height:3px;background:var(--gold)}
+.can-card:hover{border-color:var(--line-2);box-shadow:0 2px 4px rgba(28,25,23,.05),0 22px 46px rgba(28,25,23,.1);transform:translateY(-2px)}
+.can-card .idx{display:block;font-size:23px;font-weight:700;letter-spacing:.02em;color:var(--cobalt);font-variant-numeric:tabular-nums;line-height:1}
+.can-card h3{margin-top:14px;font-size:19.5px;letter-spacing:-.032em;font-weight:800;line-height:1.46;color:var(--ink);word-break:keep-all}
+.can-card p{margin-top:10px;font-size:15px;color:var(--body);line-height:1.8;word-break:keep-all}
+@media (max-width:860px){.can-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.cap-head p{max-width:none;padding-bottom:0}}
+@media (max-width:560px){.can-grid{grid-template-columns:minmax(0,1fr)}}
+
+/* ---------- why ---------- */
+.why{background:var(--cream-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:0}
+.why-wrap{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:clamp(30px,5vw,76px);align-items:center;padding:clamp(58px,7vw,104px) 0}
+.why-head h2{font-size:clamp(23px,3vw,36px);line-height:1.36;letter-spacing:-.042em;font-weight:800;margin-top:16px;color:var(--ink);text-wrap:balance;word-break:keep-all}
+.why-head p{margin-top:20px;font-size:16px;color:var(--body);line-height:1.86;word-break:keep-all;max-width:30em}
+.why-list{display:grid;gap:0;align-content:start}
+.why-list li{display:flex;gap:16px;align-items:flex-start;padding:22px 0;border-top:1px solid var(--line-2)}
+.why-list li:first-child{border-top:0;padding-top:2px}
+.why-list .wc{width:30px;height:30px;flex:none;display:grid;place-items:center;background:var(--green-700);color:var(--gold-300);border-radius:50%;margin-top:1px}
+.why-list .wc svg{width:15px;height:15px}
+.why-list b{display:block;font-size:18px;letter-spacing:-.028em;font-weight:800;line-height:1.5;color:var(--ink);word-break:keep-all}
+.why-list p{font-size:15px;color:var(--body);line-height:1.8;margin-top:6px;word-break:keep-all}
+@media (max-width:860px){.why-wrap{grid-template-columns:minmax(0,1fr);gap:32px}}
+
+/* ---------- profile ---------- */
+.profile{background:var(--cream);padding-top:clamp(54px,6.2vw,94px);padding-bottom:clamp(20px,2.6vw,30px)}
+.profile-card{position:relative;display:grid;grid-template-columns:266px minmax(0,1fr);gap:clamp(28px,3.4vw,46px);background:var(--paper);border:1px solid var(--line);border-radius:var(--r-l);padding:clamp(24px,3vw,40px);box-shadow:0 2px 4px rgba(28,25,23,.04),0 30px 70px rgba(28,25,23,.08);overflow:hidden}
+.profile-card::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:linear-gradient(90deg,var(--green-700) 0%,var(--green-600) 45%,var(--gold) 100%)}
+.avatar-col{display:flex;flex-direction:column;gap:14px}
+.avatar{position:relative;width:100%;aspect-ratio:4/5;border:1px solid #D8D1C4;border-radius:var(--r-s);background:linear-gradient(156deg,#FDFBF7 0%,#F8EFE9 56%,#F3E2DC 100%);display:grid;place-items:center;overflow:hidden}
+.avatar::after{content:"";position:absolute;inset:10px;border:1px solid rgba(153,27,27,.16);border-radius:3px;pointer-events:none}
+.avatar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.mono{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;text-align:center;padding:0 14px}
+.mono-top{font-size:10px;font-weight:800;letter-spacing:.34em;color:var(--cobalt)}
+.mono-name{font-size:34px;font-weight:800;letter-spacing:-.045em;color:var(--ink);margin-top:16px;line-height:1.15}
+.mono-rule{display:block;width:34px;height:2px;background:var(--sky);margin-top:18px;border-radius:2px}
+.mono-sub{margin-top:16px;font-size:9.5px;font-weight:700;letter-spacing:.2em;color:var(--muted);line-height:1.7}
+.avatar-note{font-size:11.5px;color:var(--muted);letter-spacing:-.01em;text-align:center}
+.name-sm{padding-top:2px}
+.name-sm b{font-size:19px;letter-spacing:-.03em;color:var(--ink);font-weight:800}
+.name-sm span{display:block;font-size:13px;color:var(--muted);margin-top:6px;line-height:1.55;letter-spacing:-.01em}
+.profile-body h2{font-size:clamp(22px,2.7vw,32px);letter-spacing:-.042em;line-height:1.36;font-weight:800;color:var(--ink);text-wrap:balance;word-break:keep-all}
+.profile-body h2 small{display:block;font-size:12px;font-weight:800;color:var(--green-600);letter-spacing:.2em;margin-bottom:14px}
+.profile-body p{color:var(--body);margin-top:11px;word-break:keep-all;font-size:15.8px;line-height:1.8}
+.profile-body h2 + p{margin-top:20px}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:26px;border-top:1px solid var(--line)}
+.stats li{padding:16px 16px 16px 0;border-right:1px solid var(--line)}
+.stats li:last-child{border-right:0}
+.stats li + li{padding-left:16px}
+.stats b{display:block;font-size:clamp(21px,2.1vw,27px);line-height:1.15;letter-spacing:-.042em;font-weight:800;color:var(--green-800);font-variant-numeric:tabular-nums}
+.stats b.txt{font-size:clamp(14px,1.3vw,16.5px);letter-spacing:-.035em;line-height:1.45;padding-top:4px}
+.stats span{display:block;margin-top:8px;font-size:12.5px;color:var(--muted);line-height:1.5;word-break:keep-all;letter-spacing:-.01em}
+.profile-links{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:24px;padding-top:20px;border-top:1px solid var(--line)}
+.plink{display:inline-flex;align-items:center;gap:8px;font-size:14.5px;font-weight:600;color:var(--body);border-bottom:1px solid transparent;padding-bottom:2px;transition:color .15s,border-color .15s}
+.plink:hover{color:var(--green-800);border-bottom-color:var(--gold)}
+.plink svg{width:16px;height:16px;color:var(--green-600)}
+@media (max-width:820px){
+  .profile-card{grid-template-columns:minmax(0,1fr);gap:24px;padding:22px}
+  .avatar-col{display:block}
+  .avatar{width:100%;aspect-ratio:16/8;margin-bottom:12px}
+  .avatar::after{inset:8px}
+  .mono-name{font-size:26px;margin-top:10px}
+  .mono-rule{margin-top:12px}
+  .mono-sub{margin-top:10px;font-size:8.5px}
+  .avatar-note{margin-bottom:16px;text-align:left}
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .stats li{padding:16px 14px 16px 0}
+  .stats li:nth-child(2n){border-right:0;padding-left:16px}
+  .stats li:nth-child(n+3){border-top:1px solid var(--line)}
+}
+
+/* ---------- lecture banner ---------- */
+.lecture{padding-top:0;padding-bottom:clamp(44px,5.6vw,80px)}
+.lec-wrap{position:relative;overflow:hidden;background:
+  radial-gradient(circle at 92% -14%,rgba(220,38,38,.30) 0%,rgba(220,38,38,.10) 42%,transparent 70%),
+  radial-gradient(circle at -4% 112%,rgba(127,29,29,.34) 0%,transparent 62%),
+  linear-gradient(134deg,#3B1A1C 0%,#2B1416 54%,#1C1917 100%);
+  color:#fff;border-radius:var(--r-l);padding:clamp(24px,3.2vw,42px);box-shadow:0 24px 54px rgba(43,20,22,.26)}
+.lec-wrap::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:linear-gradient(90deg,#FCA5A5,rgba(255,255,255,.28) 55%,transparent)}
+.lec-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:24px 32px}
+.lec-head .kicker{color:#FCA5A5}
+.lec-head .kicker::before{background:#F87171}
+.lec-head h2{font-size:clamp(23px,3vw,34px);letter-spacing:-.042em;line-height:1.3;margin-top:14px;font-weight:800;color:#fff;text-wrap:balance;word-break:keep-all}
+.lec-head p{color:rgba(255,255,255,.88);margin-top:16px;font-size:16px;max-width:38em;word-break:keep-all;line-height:1.86}
+.lec-head p strong{color:#fff;font-weight:700}
+.lec-cta{display:flex;flex-wrap:wrap;gap:10px}
+.lec-cta .btn-primary{background:var(--cta);border-color:var(--cta);color:#fff;box-shadow:0 12px 26px rgba(28,25,23,.30)}
+.lec-cta .btn-primary:hover{background:var(--cta-h);border-color:var(--cta-h);color:#fff;box-shadow:0 16px 32px rgba(28,25,23,.36)}
+.lec-cta .btn-ghost{background:rgba(255,255,255,.10);border-color:rgba(255,255,255,.55);color:#fff}
+.lec-cta .btn-ghost:hover{background:rgba(255,255,255,.2);border-color:rgba(255,255,255,.85);color:#fff}
+.lec-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:34px}
+.lec-card{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.26);border-radius:var(--r-m);padding:26px}
+.lec-card .no{font-size:12px;font-weight:800;letter-spacing:.14em;color:#FECACA}
+.lec-card h3{font-size:19px;letter-spacing:-.028em;margin-top:14px;font-weight:800;color:#fff;line-height:1.45}
+.lec-card p{font-size:15px;color:rgba(255,255,255,.88);margin-top:10px;line-height:1.8;word-break:keep-all}
+.lec-card ul{margin-top:18px;display:grid;gap:9px}
+.lec-card li{font-size:14.5px;color:#fff;display:flex;gap:9px;align-items:flex-start;line-height:1.65;word-break:keep-all}
+.lec-card li::before{content:"";width:5px;height:5px;border-radius:50%;background:#F87171;margin-top:9px;flex:none}
+.lec-foot{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;margin-top:30px;padding-top:24px;border-top:1px solid rgba(255,255,255,.3);font-size:14px;color:rgba(255,255,255,.84);line-height:1.75}
+.lec-foot b{color:#FCA5A5;font-weight:700;margin-right:7px}
+.lec-foot .sep{display:none}
+@media (max-width:860px){.lec-cards{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:560px){.lec-foot{gap:8px 20px}}
+
+/* ---------- menu / tabs ---------- */
+.menu{background:var(--paper);padding:clamp(52px,6.4vw,92px) 0 clamp(44px,5.4vw,76px);border-top:1px solid var(--line)}
+.tabs{display:flex;gap:0;margin-top:36px;border-bottom:1px solid var(--line-2);overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:0 3px 17px;margin-right:34px;border-bottom:3px solid transparent;margin-bottom:-1px;font-size:15.5px;font-weight:600;color:var(--muted);white-space:nowrap;letter-spacing:-.02em;transition:color .18s,border-color .18s}
+.tab svg{width:17px;height:17px;opacity:.6}
+.tab:hover{color:var(--green-800)}
+.tab[aria-selected="true"]{color:var(--green-800);font-weight:800;border-bottom-color:var(--gold)}
+.tab[aria-selected="true"] svg{opacity:1;color:var(--green-600)}
+.tab:first-child{padding-left:0}
+.panel{display:none;padding-top:clamp(30px,3.8vw,44px)}
+.panel.is-active{display:block;animation:fadeUp .32s ease}
+@keyframes fadeUp{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.panel-lead{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:18px;margin-bottom:32px;padding-bottom:24px;border-bottom:1px solid var(--line)}
+.panel-lead h3{font-size:clamp(21px,2.5vw,28px);letter-spacing:-.038em;font-weight:800;color:var(--ink);line-height:1.38}
+.panel-lead p{font-size:16px;color:var(--body);margin-top:9px;max-width:42em;word-break:keep-all;line-height:1.8}
+.panel-lead .btn{flex:none}
+
+/* class grid */
+.grid{display:grid;gap:16px}
+.grid.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.grid.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.grid.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (max-width:960px){
+  .grid.g4{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .grid.g3{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:640px){
+  .grid.g2,.grid.g3,.grid.g4{grid-template-columns:minmax(0,1fr)}
+}
+.card{position:relative;display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:var(--r-m);padding:26px 24px;box-shadow:0 1px 2px rgba(28,25,23,.03);transition:border-color .18s,box-shadow .22s,transform .18s}
+.card:hover{border-color:var(--line-2);box-shadow:0 18px 40px rgba(28,25,23,.1);transform:translateY(-2px)}
+.card .role{font-size:12px;font-weight:800;letter-spacing:.08em;color:var(--green-600);align-self:flex-start}
+.card.hero-card{border-top:4px solid var(--green-700)}
+.card.hero-card .role{color:var(--green-700)}
+.card h4{font-size:19.5px;letter-spacing:-.032em;font-weight:800;margin-top:12px;line-height:1.42;color:var(--ink)}
+.card .sub{font-size:14px;color:var(--muted);margin-top:7px;line-height:1.65}
+.spec{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px;margin-top:18px;padding:12px 14px;background:var(--cream);border-radius:var(--r-s);border:1px solid var(--line)}
+.spec b{font-size:17px;letter-spacing:-.03em;font-weight:800;color:var(--green-800);font-variant-numeric:tabular-nums}
+.spec span{font-size:12.5px;color:var(--muted);font-weight:600}
+.card.hero-card .spec{background:var(--cream);border-color:var(--line-2)}
+.card ul.feats{margin-top:18px;display:grid;gap:9px;flex:1}
+.card ul.feats li{font-size:14.5px;color:var(--body);display:flex;gap:9px;align-items:flex-start;line-height:1.65;word-break:keep-all}
+.card ul.feats li svg{width:15px;height:15px;flex:none;margin-top:4px;color:var(--green-600)}
+.card .cta{margin-top:24px;display:flex;gap:8px;flex-wrap:wrap}
+.card .cta .btn{flex:1;min-width:0;padding:12px 14px;font-size:14.5px}
+.note-line{display:flex;gap:12px;align-items:flex-start;margin-top:22px;font-size:15px;line-height:1.82;color:var(--body);background:var(--cream);border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:var(--r-s);padding:18px 20px}
+.note-line svg{width:17px;height:17px;flex:none;margin-top:4px;color:var(--green-600)}
+.note-line .note-txt{flex:1;min-width:0;word-break:keep-all}
+.note-line strong{color:var(--green-800);font-weight:700}
+
+/* ---------- class tracks ---------- */
+.block-title{display:flex;align-items:center;gap:10px;font-size:16px;font-weight:800;letter-spacing:-.02em;color:var(--ink);margin:38px 0 16px}
+.block-title:first-of-type{margin-top:0}
+.block-title .dotn{width:6px;height:6px;border-radius:50%;background:var(--gold);display:inline-block;flex:none}
+.tracks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.track{display:flex;flex-direction:column;border:1px solid var(--line);border-top:4px solid var(--green-700);border-radius:var(--r-m);padding:28px 26px 26px;background:#fff;box-shadow:0 1px 2px rgba(28,25,23,.03),0 16px 40px rgba(28,25,23,.05)}
+.track.shop{border-top-color:var(--gold)}
+.track-head{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.track-for{font-size:12.5px;font-weight:800;letter-spacing:.1em;color:var(--green-600)}
+.track.basic .track-for{color:var(--green-600)}
+.track.shop .track-for{color:var(--cobalt-d)}
+.track h4{font-size:clamp(22px,2.3vw,26px);letter-spacing:-.042em;font-weight:800;margin-top:12px;line-height:1.3;color:var(--ink)}
+.track .track-sub{font-size:14px;color:var(--muted);margin-top:7px;line-height:1.65}
+.track ul{margin-top:20px;display:grid;gap:11px;flex:1}
+.track li{font-size:15px;color:var(--body);display:flex;gap:10px;align-items:flex-start;line-height:1.65;word-break:keep-all}
+.track li svg{width:15px;height:15px;flex:none;margin-top:4px;color:var(--green-600)}
+.track.shop li svg{color:var(--cobalt)}
+.track .goal{margin-top:20px;background:var(--cream);border-left:4px solid var(--green-700);border-radius:var(--r-s);padding:13px 15px;font-size:14px;font-weight:600;line-height:1.65;color:var(--ink-2);word-break:keep-all}
+.track .goal b{font-weight:800;color:var(--green-800)}
+.track.shop .goal{border-left-color:var(--gold)}
+.track-cta{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.track-cta .btn{flex:1;min-width:0;padding:12px 14px;font-size:14.5px}
+@media (max-width:860px){.tracks{grid-template-columns:minmax(0,1fr)}.track{padding:24px 22px}}
+
+/* reviews */
+.review{display:flex;flex-direction:column;gap:16px}
+.review .quotes{font-size:16px;line-height:1.9;color:var(--body);letter-spacing:-.01em;flex:1;word-break:keep-all}
+.review .quotes::before{content:"“";display:block;font-size:40px;line-height:.6;color:var(--gold);margin-bottom:12px;font-family:Georgia,serif}
+.review .who{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:14px}
+.review .who .av{width:30px;height:30px;border-radius:50%;border:1px solid var(--line-2);color:var(--green-800);display:grid;place-items:center;font-weight:700;font-size:12px;flex:none;background:var(--cream)}
+.tag-sample{position:absolute;right:18px;top:18px;font-size:11px;font-weight:600;letter-spacing:.04em;color:var(--muted);border:1px solid var(--line);border-radius:3px;padding:2px 8px;background:var(--cream)}
+.cafe-band{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:center;background:var(--cream-2);border:1px solid var(--line-2);border-radius:var(--r-m);padding:26px 28px;margin-top:18px}
+.cafe-band h4{font-size:18px;letter-spacing:-.032em;font-weight:800;color:var(--ink);display:flex;align-items:center;gap:9px;line-height:1.45}
+.cafe-band h4 svg{color:var(--gold);flex:none}
+.cafe-band p{font-size:14.5px;color:var(--body);margin-top:8px;line-height:1.75;word-break:keep-all}
+.cafe-band p strong{color:var(--green-800)}
+.cafe-band .btn{flex:none}
+@media (max-width:640px){.cafe-band{grid-template-columns:minmax(0,1fr);padding:22px}.cafe-band .btn{width:100%}}
+
+/* tool cards */
+.tool{display:flex;flex-direction:column;gap:12px;position:relative;overflow:hidden}
+.tool .ico{display:block;color:var(--green-700);margin-bottom:2px}
+.tool .ico.gold{color:var(--gold)}
+.tool .ico.green{color:var(--green-600)}
+.tool .ico.violet{color:var(--green-700)}
+.tool .ico svg{width:26px;height:26px}
+.tool h4{font-size:19px;margin-top:2px}
+.tool p{font-size:14.5px;color:var(--body);line-height:1.8;flex:1;word-break:keep-all}
+.tool .go{display:inline-flex;align-items:center;gap:7px;font-size:14.5px;font-weight:700;color:var(--green-800);margin-top:4px;word-break:keep-all}
+.tool .go svg{width:15px;height:15px;transition:transform .18s;color:var(--gold)}
+.tool:hover .go svg{transform:translate(2px,-2px)}
+.tool a.stretch{position:absolute;inset:0;border-radius:inherit}
+.tool.feature{border-top:4px solid var(--green-700)}
+.badge-mini{font-size:11.5px;font-weight:700;letter-spacing:.02em;color:var(--cobalt-d);align-self:flex-start}
+
+/* video slot */
+.video-slot{position:relative;aspect-ratio:16/9;border-radius:var(--r-s);background:linear-gradient(150deg,#2B1416,#991B1B);display:grid;place-items:center;overflow:hidden;margin-bottom:2px}
+.video-slot::after{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.22) 1px,transparent 1px);background-size:18px 18px;opacity:.45}
+.video-slot .play{position:relative;z-index:1;width:46px;height:46px;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 10px 24px rgba(28,25,23,.28)}
+.video-slot .play svg{width:17px;height:17px;color:var(--cobalt);margin-left:2px}
+.video-slot .slot-tag{position:absolute;left:10px;bottom:10px;z-index:1;font-size:10.5px;font-weight:600;letter-spacing:.06em;color:rgba(255,255,255,.9);border:1px solid rgba(255,255,255,.4);border-radius:3px;padding:2px 7px}
+
+/* book */
+.book{display:grid;grid-template-columns:134px minmax(0,1fr);gap:24px;align-items:start}
+.cover{position:relative;aspect-ratio:2/2.86;border-radius:2px 5px 5px 2px;overflow:hidden;box-shadow:0 14px 30px rgba(28,25,23,.2);display:flex;flex-direction:column;justify-content:space-between;padding:16px 14px;color:var(--cream)}
+.cover::after{content:"";position:absolute;left:0;top:0;bottom:0;width:8px;background:linear-gradient(90deg,rgba(0,0,0,.26),rgba(0,0,0,0))}
+.cover .c-top{font-size:9px;letter-spacing:.14em;opacity:.72;font-weight:600}
+.cover .c-title{font-size:18px;font-weight:800;line-height:1.34;letter-spacing:-.032em;word-break:keep-all}
+.cover .c-bot{font-size:10px;opacity:.78;letter-spacing:.04em}
+.cover.coral{background:linear-gradient(160deg,#DC2626,#7F1D1D)}
+.cover.violet{background:linear-gradient(160deg,#7F1D1D,#2B1416)}
+.cover.ink{background:linear-gradient(160deg,#1C1917,#4C0F12)}
+.book h4{font-size:19px;letter-spacing:-.032em;font-weight:800;line-height:1.45;color:var(--ink)}
+.book .meta{font-size:13px;color:var(--muted);margin-top:7px}
+.book p{font-size:14.5px;color:var(--body);margin-top:13px;line-height:1.8;word-break:keep-all}
+.book .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.book .tags span{font-size:11.5px;font-weight:600;color:var(--green-700);border:1px solid var(--line-2);background:var(--cream);border-radius:3px;padding:3px 8px}
+@media (max-width:640px){
+  .book{grid-template-columns:96px minmax(0,1fr);gap:16px}
+  .cover{padding:12px 10px}
+  .cover .c-title{font-size:14px}
+  .cover .c-top,.cover .c-bot{font-size:8px}
+}
+.ebook-band{margin-top:18px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:18px;align-items:center;background:var(--cream);border:1px solid var(--line-2);border-radius:var(--r-m);padding:26px 28px}
+.ebook-band h4{font-size:18.5px;letter-spacing:-.032em;font-weight:800;color:var(--ink)}
+.ebook-band p{font-size:14.5px;color:var(--body);margin-top:8px;word-break:keep-all;line-height:1.75}
+.ebook-band p strong{color:var(--green-800)}
+.ebook-band .btn{flex:none}
+@media (max-width:640px){.ebook-band{grid-template-columns:minmax(0,1fr);padding:22px}.ebook-band .btn{width:100%}}
+
+/* prompts */
+.prompts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:16px}
+.prompt{background:var(--cream);border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:var(--r-s);padding:18px 20px}
+.prompt small{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.08em;color:var(--cobalt-d)}
+.prompt p{margin-top:9px;font-size:14.5px;font-weight:500;color:var(--ink-2);line-height:1.8;word-break:keep-all}
+@media (max-width:860px){.prompts{grid-template-columns:minmax(0,1fr)}}
+
+/* accordion */
+.acc{margin-top:26px;border:1px solid var(--line);border-radius:var(--r-m);overflow:hidden;background:#fff}
+.acc details{border-bottom:1px solid var(--line)}
+.acc details:last-child{border-bottom:0}
+.acc summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:20px 24px;font-weight:700;font-size:16px;letter-spacing:-.02em;color:var(--ink)}
+.acc summary::-webkit-details-marker{display:none}
+.acc summary .plus{position:relative;width:20px;height:20px;flex:none;display:grid;place-items:center}
+.acc summary .plus::before,.acc summary .plus::after{content:"";position:absolute;background:var(--green-600);border-radius:1px;transition:transform .2s,opacity .2s}
+.acc summary .plus::before{width:12px;height:1.5px}
+.acc summary .plus::after{width:1.5px;height:12px}
+.acc details[open] summary .plus::before,.acc details[open] summary .plus::after{background:var(--gold)}
+.acc details[open] summary .plus::after{transform:rotate(90deg);opacity:0}
+.acc .body{padding:0 24px 22px;font-size:15px;color:var(--body);line-height:1.88}
+.acc .body p+p{margin-top:10px}
+.acc .body ul{display:grid;gap:8px;margin-top:8px}
+.acc .body li{display:flex;gap:10px;align-items:flex-start;word-break:keep-all}
+.acc .body li::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--gold);margin-top:9px;flex:none}
+
+/* contact band */
+.contact{padding:clamp(14px,2vw,28px) 0 clamp(40px,5vw,64px)}
+.ct-band{position:relative;overflow:hidden;background:
+  radial-gradient(700px 460px at 92% -18%,rgba(220,38,38,.12) 0%,rgba(239,68,68,.04) 46%,transparent 72%),
+  linear-gradient(160deg,#FFFFFF 0%,#FCF8F3 56%,#F7ECE5 100%);
+  border:1px solid #E7E2D8;border-radius:var(--r-l);padding:clamp(38px,5.6vw,72px);text-align:center;box-shadow:0 20px 48px rgba(120,53,40,.10)}
+.ct-band::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:linear-gradient(90deg,#991B1B,#DC2626 52%,#EF4444)}
+.ct-band h2{font-size:clamp(23px,3.2vw,38px);letter-spacing:-.042em;line-height:1.36;font-weight:800;color:var(--ink);text-wrap:balance;word-break:keep-all}
+.ct-band p{color:var(--body);margin:18px auto 0;max-width:34em;word-break:keep-all;font-size:16.5px;line-height:1.85}
+.ct-actions .btn-primary{background:var(--cta);border-color:var(--cta);color:#fff;box-shadow:0 12px 28px rgba(220,38,38,.28)}
+.ct-actions .btn-primary:hover{background:var(--cta-h);border-color:var(--cta-h);color:#fff;box-shadow:0 16px 32px rgba(153,27,27,.32)}
+.ct-actions .btn-ghost{background:#fff;border-color:var(--line-2);color:var(--cobalt)}
+.ct-actions .btn-ghost:hover{background:#fff;border-color:var(--cobalt);color:var(--cobalt-d)}
+.ct-actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:34px}
+.ct-links{display:flex;flex-wrap:wrap;gap:12px 26px;justify-content:center;margin-top:30px;padding-top:24px;border-top:1px solid var(--line);font-size:14.5px;color:var(--body)}
+.ct-links a{display:inline-flex;align-items:center;gap:7px;font-weight:600;color:var(--ink-2);border-bottom:1px solid transparent;padding-bottom:2px}
+.ct-links a:hover{color:var(--cobalt);border-bottom-color:var(--sky)}
+.ct-links svg{width:15px;height:15px;color:var(--gold)}
+
+/* footer */
+.ft{background:linear-gradient(180deg,#FFFFFF 0%,#FAF7F2 100%);border-top:1px solid var(--line);color:var(--muted);padding:clamp(40px,5vw,64px) 0 32px;font-size:13.5px}
+.ft-top{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:flex-start;padding-bottom:30px;border-bottom:1px solid var(--line)}
+.ft-brand{display:flex;align-items:center;gap:12px;color:var(--ink)}
+.ft-brand .brand-mark{background:var(--cobalt);box-shadow:0 6px 16px rgba(153,27,27,.24)}
+.ft-brand b{font-size:19px;letter-spacing:-.03em;font-weight:800;color:var(--ink);display:block;line-height:1.05}
+.ft-brand small{display:block;font-size:9px;letter-spacing:.26em;color:var(--gold);margin-top:4px}
+.ft-nav{display:flex;flex-wrap:wrap;gap:10px 22px;max-width:560px}
+.ft-nav a{color:var(--body);font-weight:600;font-size:14px}
+.ft-nav a:hover{color:var(--cobalt)}
+.ft-info{margin-top:24px;display:grid;gap:6px;font-size:13px;line-height:1.75;color:var(--muted)}
+.ft-info b{color:var(--green-600);font-weight:700;margin-right:6px}
+.ft-bot{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;margin-top:24px;font-size:12px;color:var(--faint);letter-spacing:.01em}
+
+/* toast */
+.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,16px);background:var(--cobalt);color:#fff;font-size:14px;font-weight:600;padding:13px 20px;border-radius:var(--r-s);box-shadow:0 16px 36px rgba(153,27,27,.32);opacity:0;pointer-events:none;transition:opacity .22s,transform .22s;z-index:150;border:1px solid rgba(255,255,255,.24)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* reveal */
+html.js .reveal{opacity:0;transform:translateY(10px);transition:opacity .55s ease,transform .55s ease}
+html.js .reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  html.js .reveal{opacity:1;transform:none;transition:none}
+  .panel.is-active{animation:none}
+}
+@media (max-width:640px){
+  .tabs{-webkit-mask-image:linear-gradient(to right,#000 82%,transparent 100%);mask-image:linear-gradient(to right,#000 82%,transparent 100%)}
+}
+@media (max-width:560px){
+  .wrap{padding-left:max(22px,env(safe-area-inset-left));padding-right:max(22px,env(safe-area-inset-right))}
+  .hero-caps{gap:10px 24px}
+  .hero-caps li+li::before{display:none}
+  .hero-cta .btn{padding:15px 22px;font-size:15.5px;flex:1 1 auto}
+  .tabs{margin-top:28px}
+  .tab{margin-right:26px;font-size:14.5px}
+  .ct-actions{flex-direction:column;align-items:stretch}
+  .ct-actions .btn{width:100%}
+  .lec-cta{width:100%;flex-direction:column}
+  .lec-cta .btn{width:100%}
+  .ct-links{justify-content:center}
+  body{font-size:16.5px}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+
+<!-- ===== header ===== -->
+<header class="hd" id="hd">
+  <div class="wrap hd-in">
+    <a class="brand" href="#top" aria-label="업글미 홈">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V13"/><path d="M10 19V9"/><path d="M16 19V5"/><path d="M20 7l-4-3"/></svg>
+      </span>
+      <span><b>업글미</b><small>UPGLE.ME</small></span>
+    </a>
+
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="#menu" data-tab="class" aria-current="true">1:1 클래스 &amp; 상담</a>
+      <a href="#menu" data-tab="review">출강 · 수강 후기</a>
+      <a href="#menu" data-tab="tips">꿀팁</a>
+      <a href="#menu" data-tab="books">도서 &amp; 전자책</a>
+      <a href="#menu" data-tab="record">강의 녹화본 · 영상</a>
+    </nav>
+
+    <div class="hd-cta">
+      <a class="btn btn-ghost btn-sm" href="#lecture">출강 문의</a>
+      <a class="btn btn-primary btn-sm" href="https://open.kakao.com/o/s1mUtsVi" target="_blank" rel="noopener">카톡 상담</a>
+    </div>
+
+    <button class="burger" id="burger" aria-label="메뉴 열기" aria-expanded="false" aria-controls="drawer"><span></span></button>
+  </div>
+</header>
+
+<!-- mobile drawer -->
+<div class="drawer" id="drawer" data-open="false">
+  <div class="drawer-bg" data-close></div>
+  <div class="drawer-panel" role="dialog" aria-modal="true" aria-label="메뉴">
+    <div class="drawer-top">
+      <span class="brand"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V13"/><path d="M10 19V9"/><path d="M16 19V5"/><path d="M20 7l-4-3"/></svg></span><span><b>업글미</b><small>UPGLE.ME</small></span></span>
+      <button class="drawer-x" data-close aria-label="메뉴 닫기">✕</button>
+    </div>
+    <a class="d-link" href="#menu" data-tab="class" data-close>1:1 클래스 &amp; 상담 <i>→</i></a>
+    <a class="d-link" href="#menu" data-tab="review" data-close>출강 · 수강 후기 <i>→</i></a>
+    <a class="d-link" href="#menu" data-tab="tips" data-close>꿀팁 <i>→</i></a>
+    <a class="d-link" href="#menu" data-tab="books" data-close>도서 &amp; 전자책 <i>→</i></a>
+    <a class="d-link" href="#menu" data-tab="record" data-close>강의 녹화본 · 영상 <i>→</i></a>
+    <a class="d-link" href="#lecture" data-close>기관 · 기업 출강 <i>→</i></a>
+    <a class="btn btn-primary" href="https://open.kakao.com/o/s1mUtsVi" target="_blank" rel="noopener">카카오톡으로 상담하기</a>
+    <a class="btn btn-ghost" href="mailto:ryeoni400@naver.com">이메일 보내기</a>
+    <p class="d-small">업글미 · 박유련<br>ryeoni400@naver.com</p>
+  </div>
+</div>
+
+<main id="main">
+<span id="top"></span>
+
+<!-- ===== hero ===== -->
+<section class="hero">
+  <div class="wrap hero-wrap">
+    <span class="eyebrow"><span class="rule" aria-hidden="true"></span>나를 알고, 성장해서, 내가 원하는 삶으로</span>
+    <h1>
+      <span class="h-line">AI가 처음이어도 괜찮습니다.</span>
+      <span class="h-line em">혼자서도 AI를 쓸 수 있게.</span>
+    </h1>
+    <div class="hero-in">
+    <div class="hero-copy">
+    <p class="lede">챗GPT가 좋다는 이야기는 많이 들었지만 어디서부터 시작해야 할지 모르시겠나요?</p>
+    <p class="lede">컴퓨터를 잘하지 않아도, AI를 처음 접해도 괜찮습니다. 내 생활과 업무에 필요한 AI 활용법부터 차근차근 알려드립니다.</p>
+    <ul class="hero-caps">
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>AI 왕초보 환영</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>1:1 맞춤 교육</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>수업 후 피드백</li>
+    </ul>
+    <div class="hero-cta">
+      <a class="btn btn-primary" href="#menu" data-tab="class">나에게 맞는 수업 찾기
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg>
+      </a>
+      <a class="btn btn-ghost" href="https://open.kakao.com/o/s1mUtsVi" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 9.3 9.3 0 0 1-3.3-.6L3 21l1.8-5.1A8.2 8.2 0 0 1 3 11.5C3 6.9 7 3 12 3s9 3.9 9 8.5z"/></svg>카카오톡 상담
+      </a>
+    </div>
+    <p class="hero-note">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+      스마트폰 또는 노트북으로 시작할 수 있습니다.
+    </p>
+    </div>
+    <aside class="hero-side" aria-label="두 가지 대표 수업">
+      <a class="hero-pick a" href="#menu" data-tab="class" data-scroll="track-basic">
+        <span class="hp-label">AI가 처음인 분들을 위한</span>
+        <span class="hp-title">AI 왕초보반</span>
+        <span class="hp-desc">내 일상에 필요한 AI를 혼자 활용하기</span>
+        <span class="hp-go">AI 왕초보반 알아보기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></span>
+      </a>
+      <a class="hero-pick b" href="#menu" data-tab="class" data-scroll="track-shop">
+        <span class="hp-label">혼자 일하는 분들을 위한</span>
+        <span class="hp-title">1인 사장님 AI·SNS 실전반</span>
+        <span class="hp-desc">내 일과 사업에 맞는 AI 활용법 익히기</span>
+        <span class="hp-go">1인 사장님반 알아보기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></span>
+      </a>
+    </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ===== START HERE ===== -->
+<section class="sec start" id="start">
+  <div class="wrap">
+    <div class="start-head reveal">
+      <span class="kicker">START HERE</span>
+      <h2>지금 어떤 고민을 하고 계신가요?</h2>
+    </div>
+    <div class="start-grid reveal">
+      <a class="start-card coral" href="#menu" data-tab="class" data-scroll="track-basic">
+        <span class="idx" aria-hidden="true">01</span>
+        <h3>AI를 처음 배우고 싶어요.</h3>
+        <p>챗GPT 사용법부터 일상생활, 이미지와 영상 만들기까지 쉽게 배우고 싶은 분</p>
+        <span class="go">AI 왕초보반 알아보기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></span>
+      </a>
+      <a class="start-card violet" href="#menu" data-tab="class" data-scroll="track-shop">
+        <span class="idx" aria-hidden="true">02</span>
+        <h3>AI로 내 일과 사업을 키우고 싶어요.</h3>
+        <p>SNS 홍보, 콘텐츠 제작, 업무 효율을 높이고 싶은 1인 사장님과 프리랜서</p>
+        <span class="go">1인 사장님반 알아보기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></span>
+      </a>
+      <a class="start-card green" href="#lecture">
+        <span class="idx" aria-hidden="true">03</span>
+        <h3>AI 강사를 찾고 있어요.</h3>
+        <p>도서관, 복지관, 평생학습관, 기업 등 대상별 맞춤 AI 교육이 필요한 담당자</p>
+        <span class="go">기관·기업 출강 알아보기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== capability ===== -->
+<section class="sec cap" id="capability">
+  <div class="wrap">
+    <div class="cap-head reveal">
+      <div>
+        <span class="kicker">WHAT YOU CAN DO</span>
+        <h2>AI를 배우면 이런 일을 할 수 있습니다.</h2>
+      </div>
+      <p>복잡한 기능을 외우는 것이 아니라, 내가 하고 싶었던 일을 직접 해보는 수업입니다.</p>
+    </div>
+    <div class="can-grid reveal">
+      <article class="can-card">
+        <span class="idx" aria-hidden="true">01</span>
+        <h3>AI와 대화하기</h3>
+        <p>나에게 필요한 답을 얻는 질문법, 글쓰기, 정보 정리</p>
+      </article>
+      <article class="can-card">
+        <span class="idx" aria-hidden="true">02</span>
+        <h3>일상생활에 활용하기</h3>
+        <p>여행 계획, 장보기, 요리, 자녀 공부, 문서 이해하기</p>
+      </article>
+      <article class="can-card">
+        <span class="idx" aria-hidden="true">03</span>
+        <h3>이미지와 영상 만들기</h3>
+        <p>사진 활용, 카드뉴스, 움직이는 이미지, 유튜브 영상 제작</p>
+      </article>
+      <article class="can-card">
+        <span class="idx" aria-hidden="true">04</span>
+        <h3>내 가게와 사업 홍보하기</h3>
+        <p>블로그, 인스타그램, 스레드, 상품 소개글 만들기</p>
+      </article>
+      <article class="can-card">
+        <span class="idx" aria-hidden="true">05</span>
+        <h3>나만의 홈페이지 만들기</h3>
+        <p>자기소개, 포트폴리오, 가게 소개 웹페이지 제작</p>
+      </article>
+      <article class="can-card">
+        <span class="idx" aria-hidden="true">06</span>
+        <h3>혼자 하는 일 줄이기</h3>
+        <p>반복 업무, 아이디어 정리, 콘텐츠 기획에 AI 활용하기</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== why ===== -->
+<section class="sec why" id="why">
+  <div class="wrap">
+    <div class="why-wrap reveal">
+      <div class="why-head">
+        <span class="kicker">WHY UPGLE.ME</span>
+        <h2>배울 때만 이해되는 수업이 아닌,<br>집에서도 혼자 할 수 있는 수업.</h2>
+        <p>수업에서는 다 알겠는데 집에 돌아오면 다시 막히셨나요? 업글미는 그 막막함까지 함께 해결합니다.</p>
+      </div>
+      <ul class="why-list">
+        <li>
+          <span class="wc" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 12.4l2.4 2.4 4.6-5"/></svg></span>
+          <div><b>내 수준에서 시작합니다.</b><p>컴퓨터 사용이 익숙하지 않아도 괜찮습니다. 지금 할 수 있는 것부터 시작합니다.</p></div>
+        </li>
+        <li>
+          <span class="wc" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 12.4l2.4 2.4 4.6-5"/></svg></span>
+          <div><b>내가 필요한 것을 배웁니다.</b><p>정해진 기능을 일방적으로 설명하지 않고, 목적과 상황에 맞게 수업을 진행합니다.</p></div>
+        </li>
+        <li>
+          <span class="wc" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 12.4l2.4 2.4 4.6-5"/></svg></span>
+          <div><b>직접 만들면서 배웁니다.</b><p>설명을 듣는데서 끝나지 않고 내 글, 이미지, 영상 등 필요한 결과물을 직접 만들어 봅니다.</p></div>
+        </li>
+        <li>
+          <span class="wc" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 12.4l2.4 2.4 4.6-5"/></svg></span>
+          <div><b>수업이 끝난 후에도 질문할 수 있습니다.</b><p>혼자 복습하다 막히는 부분은 프로그램별 피드백 기간 동안 질문할 수 있습니다.</p></div>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ===== profile ===== -->
+<section class="sec profile" id="about">
+  <div class="wrap">
+    <div class="profile-card reveal">
+      <div class="avatar-col">
+        <div class="avatar">
+          <!-- 실제 사진을 넣으실 때: 아래 .mono 묶음을 지우고 <img src="profile.jpg" alt="업글미 박유련"> 를 넣으면 됩니다 -->
+          <span class="mono" role="img" aria-label="업글미 박유련 프로필 사진 자리">
+            <span class="mono-top">UPGLE.ME</span>
+            <span class="mono-name">박유련</span>
+            <span class="mono-rule" aria-hidden="true"></span>
+            <span class="mono-sub">STUDIO PORTRAIT</span>
+          </span>
+        </div>
+        <p class="avatar-note">프로필 사진 등록 예정</p>
+        <div class="name-sm"><b>박유련(해뷰리)</b><span>업글미 대표 | 왕초보 AI 강사 · 작가</span></div>
+      </div>
+
+      <div class="profile-body">
+        <h2><small>MEET YOUR COACH</small>AI를 배우는 데 나이도, 컴퓨터 실력도 장벽이 되지 않습니다.</h2>
+        <p>안녕하세요. 왕초보 AI 강사이자 업글미 대표 박유련(해뷰리)입니다.</p>
+        <p>저 역시 아이를 키우며 SNS와 AI를 독학했고, 이를 통해 작가, 강사, 사업가라는 새로운 기회를 만들어 왔습니다.</p>
+        <p>그래서 처음 시작하는 분들이 어디서 막히고, 무엇을 어려워하는지 잘 압니다.</p>
+        <p>AI를 배우고 싶지만 어디서부터 시작해야 할지 막막하신가요? 배워도 혼자 활용하지 못할까 걱정되시나요?</p>
+        <p>어려운 기능을 무작정 가르치지 않습니다. 여러분에게 필요한 AI 활용법을 찾아 직접 써먹을 수 있도록 알려드립니다.</p>
+        <p>AI를 배우는 것에서 끝나지 않고, AI로 원하는 일을 할 수 있도록 돕겠습니다.</p>
+
+        <ul class="stats">
+          <li><b>2.5만+</b><span>인스타그램 팔로워</span></li>
+          <li><b>119만</b><span>릴스 최고 조회수</span></li>
+          <li><b class="txt">종이책·전자책</b><span>작가 및 콘텐츠 제작</span></li>
+          <li><b class="txt">기관·기업 출강</b><span>왕초보 맞춤 실습 교육</span></li>
+        </ul>
+
+        <div class="profile-links">
+          <a class="plink" href="https://www.instagram.com/upgle.me/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>인스타그램</a>
+          <a class="plink" href="https://cafe.naver.com/grayzm8t0" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5V5a2 2 0 0 1 2-2h13v18H6.5A2.5 2.5 0 0 0 4 19.5z"/><path d="M8 7h7"/></svg>네이버 카페</a>
+          <a class="plink" href="https://smartstore.naver.com/upgrademommy" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2l-3 5h18l-3-5z"/><path d="M3 7v13h18V7"/><path d="M9 20v-6h6v6"/></svg>스마트스토어</a>
+          <a class="plink" href="https://open.kakao.com/o/s1mUtsVi" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 9.3 9.3 0 0 1-3.3-.6L3 21l1.8-5.1A8.2 8.2 0 0 1 3 11.5C3 6.9 7 3 12 3s9 3.9 9 8.5z"/></svg>카카오톡 오픈채팅</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== lecture banner (프로필 바로 아래) ===== -->
+<section class="sec lecture" id="lecture">
+  <div class="wrap">
+    <div class="lec-wrap reveal">
+      <div class="lec-head">
+        <div>
+          <span class="kicker">기관 · 기업 출강</span>
+          <h2>수업이 끝나면,<br>손에 하나는 남습니다.</h2>
+          <p>도서관·복지관·평생학습관·기업 교육까지, 듣는 사람의 눈높이에 맞춰 커리큘럼을 새로 짭니다. 어르신·주부반은 <strong>AI 왕초보반</strong>으로 첫걸음부터, 소상공인은 <strong>1인 사장님반</strong>으로 가게 홍보 실전부터 준비해 갑니다.</p>
+        </div>
+        <div class="lec-cta">
+          <a class="btn btn-primary" href="mailto:ryeoni400@naver.com?subject=%5B%EC%B6%9C%EA%B0%95%20%EB%AC%B8%EC%9D%98%5D%20%EA%B8%B0%EA%B4%80%EB%AA%85%20%2F%20%EC%9D%BC%EC%A0%95%20%2F%20%EB%8C%80%EC%83%81">출강 문의 메일
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3.5 7l8.5 6 8.5-6"/></svg>
+          </a>
+          <a class="btn btn-ghost" href="https://open.kakao.com/o/s1mUtsVi" target="_blank" rel="noopener">카톡으로 상담</a>
+        </div>
+      </div>
+
+      <div class="lec-cards">
+        <article class="lec-card">
+          <span class="no">01 · AI 왕초보반</span>
+          <h3>AI가 처음인 주민·수강생</h3>
+          <p>계정 만들기부터 첫 질문까지. AI가 무섭지 않게, 한 번 써 보게 만드는 수업이에요.</p>
+          <ul>
+            <li>생성형 AI 첫 사용 · 질문 잘 하는 법</li>
+            <li>내 삶·일상에 바로 쓰는 AI</li>
+            <li>나만의 소개 웹페이지 만들기</li>
+            <li>내 물건·내 이야기로 예시 만들기</li>
+          </ul>
+        </article>
+        <article class="lec-card">
+          <span class="no">02 · 1인 사장님반</span>
+          <h3>1인 사장님·소상공인</h3>
+          <p>홍보할 사람이 나 하나뿐인 가게를 위한 수업. 수업 끝에 올릴 수 있는 홍보물이 하나 나옵니다.</p>
+          <ul>
+            <li>가게 홍보 글 · 상세페이지 만들기</li>
+            <li>릴스·숏폼 기획하고 영상 만들기</li>
+            <li>가게 소개 웹페이지 직접 만들기</li>
+            <li>매출로 이어지는 10분 홍보 루틴</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="lec-foot">
+        <span><b>진행</b> 60~120분 · 1~4회차</span>
+        <span class="sep"></span>
+        <span><b>준비물</b> 스마트폰 또는 노트북</span>
+        <span class="sep"></span>
+        <span><b>대상</b> 어르신 · 주부 · 소상공인 · 1인 사업자</span>
+        <span class="sep"></span>
+        <span><b>출강 이력</b> 화성시평생학습관 · 향남복합문화센터 · 화성모두누림센터 · 은평구평생학습관 · 한국에너지정보문화재단</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== menu tabs ===== -->
+<section class="menu" id="menu">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">MENU</span>
+      <h2>필요한 것만 골라 보세요</h2>
+      <p>배우고 싶은 것, 궁금한 것, 바로 써먹을 것을 메뉴에서 누르면 한 번에 보여 드려요.</p>
+    </div>
+
+    <div class="tabs" role="tablist" aria-label="업글미 메뉴">
+      <button class="tab" role="tab" id="tab-class" aria-selected="true" aria-controls="panel-class" data-tab="class">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 4.5-9 4.5-9-4.5L12 3z"/><path d="M6 10.5V16c0 1.7 2.7 3 6 3s6-1.3 6-3v-5.5"/></svg>1:1 클래스 &amp; 상담
+      </button>
+      <button class="tab" role="tab" id="tab-review" aria-selected="false" aria-controls="panel-review" data-tab="review" tabindex="-1">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 9.3 9.3 0 0 1-3.3-.6L3 21l1.8-5.1A8.2 8.2 0 0 1 3 11.5C3 6.9 7 3 12 3s9 3.9 9 8.5z"/></svg>출강 · 수강 후기
+      </button>
+      <button class="tab" role="tab" id="tab-tips" aria-selected="false" aria-controls="panel-tips" data-tab="tips" tabindex="-1">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 21h4"/><path d="M12 3a6 6 0 0 0-3.6 10.8c.7.6 1.1 1.3 1.3 2.2h4.6c.2-.9.6-1.6 1.3-2.2A6 6 0 0 0 12 3z"/></svg>꿀팁
+      </button>
+      <button class="tab" role="tab" id="tab-books" aria-selected="false" aria-controls="panel-books" data-tab="books" tabindex="-1">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5V5a2 2 0 0 1 2-2h13v18H6.5A2.5 2.5 0 0 0 4 19.5z"/><path d="M8 7h7"/><path d="M8 11h5"/></svg>도서 &amp; 전자책
+      </button>
+      <button class="tab" role="tab" id="tab-record" aria-selected="false" aria-controls="panel-record" data-tab="record" tabindex="-1">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="13" rx="3"/><path d="M10 9.5l5 2.5-5 2.5z"/><path d="M8 21h8"/></svg>강의 녹화본 · 영상
+      </button>
+    </div>
+
+    <!-- ---------- panel 1: 클래스 ---------- -->
+    <div class="panel is-active" id="panel-class" role="tabpanel" aria-labelledby="tab-class" tabindex="0">
+      <div class="panel-lead">
+        <div>
+          <h3>내가 배우고 싶은 것부터 시작하세요.</h3>
+          <p>배우는 목적에 따라 수업을 선택하고, 필요한 기간만큼 함께합니다.</p>
+        </div>
+        <a class="btn btn-primary btn-sm" href="https://smartstore.naver.com/upgrademommy" target="_blank" rel="noopener">신청·안내 보기
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5"/></svg>
+        </a>
+      </div>
+
+      <h4 class="block-title"><span class="dotn"></span>먼저, 내 반을 고르세요</h4>
+      <div class="tracks">
+        <article class="track basic" id="track-basic">
+          <div class="track-head">
+            <span class="track-for">AI가 처음인 분들을 위한</span>
+          </div>
+          <h4>AI 왕초보반</h4>
+          <p class="track-sub">이런 분께 추천합니다.</p>
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>챗GPT를 설치했지만 사용하기 어려운 분</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>컴퓨터나 스마트폰 사용이 익숙하지 않은 분</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>AI로 사진과 영상, 글을 만들어 보고 싶은 분</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>새로운 취미나 활동을 시작하고 싶은 분</li>
+          </ul>
+          <div class="goal"><b>목표:</b> 내 일상에 필요한 AI를 혼자 활용하기</div>
+          <div class="track-cta">
+            <a class="btn btn-primary" href="https://open.kakao.com/o/s1mUtsVi" target="_blank" rel="noopener">카톡으로 문의</a>
+            <a class="btn btn-ghost" href="https://smartstore.naver.com/upgrademommy" target="_blank" rel="noopener">신청·안내 보기</a>
+          </div>
+        </article>
+        <article class="track shop" id="track-shop">
+          <div class="track-head">
+            <span class="track-for">혼자 일하는 분들을 위한</span>
+          </div>
+          <h4>1인 사장님 AI·SNS 실전반</h4>
+          <p class="track-sub">이런 분께 추천합니다.</p>
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>SNS를 시작하고 싶지만 무엇을 올릴지 모르는 분</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>매번 홍보 글과 영상 제작이 부담스러운 분</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>AI로 업무 시간을 줄이고 싶은 분</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>내 경험과 전문성을 콘텐츠로 만들고 싶은 분</li>
+          </ul>
+          <div class="goal"><b>목표:</b> 내 일과 사업에 맞는 AI 활용법 익히기</div>
+          <div class="track-cta">
+            <a class="btn btn-violet" href="https://open.kakao.com/o/s1mUtsVi" target="_blank" rel="noopener">카톡으로 문의</a>
+            <a class="btn btn-ghost" href="https://smartstore.naver.com/upgrademommy" target="_blank" rel="noopener">신청·안내 보기</a>
+          </div>
+        </article>
+      </div>
+
+      <h4 class="block-title"><span class="dotn" style="background:var(--ink)"></span>수업 형태 &amp; 기간</h4>
+
+      <div class="grid g4">
+        <article class="card hero-card">
+          <span class="role">가볍게 시작</span>
+          <h4>원데이 맞춤 클래스</h4>
+          <p class="sub">일단 한 번 해 보고 싶다면</p>
+          <div class="spec"><b>60분 1:1</b><span>입문 체험</span></div>
+          <ul class="feats">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>60분 수업 1회</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>수업일 포함 2일 피드백</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>내가 고른 주제 하나로 진행</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>온라인(ZOOM) · 대면 선택 가능</li>
+          </ul>
+          <div class="cta"><a class="btn btn-primary" href="https://smartstore.naver.com/upgrademommy" target="_blank" rel="noopener">신청·안내 보기</a></div>
+        </article>
+
+        <article class="card">
+          <span class="role">1주 집중</span>
+          <h4>실전형 1주 집중 코칭</h4>
+          <p class="sub">배운 걸 일주일 안에 내 것으로</p>
+          <div class="spec"><b>90분 수업 + 7일</b><span>피드백</span></div>
+          <ul class="feats">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>90분 수업 1회</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>7일 피드백</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>온라인(ZOOM) · 대면 선택 가능</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>대면 수업은 신청 시 옵션 선택</li>
+          </ul>
+          <div class="cta"><a class="btn btn-ghost" href="https://smartstore.naver.com/upgrademommy" target="_blank" rel="noopener">신청·안내 보기</a></div>
+        </article>
+
+        <article class="card">
+          <span class="role">2주 밀착</span>
+          <h4>성장형 2주 집중 코칭</h4>
+          <p class="sub">결과물까지 같이 완성하고 싶다면</p>
+          <div class="spec"><b>90분×2회 + 14일</b><span>피드백</span></div>
+          <ul class="feats">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>90분 수업 2회</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>14일 피드백</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>온라인(ZOOM) · 대면 선택 가능</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>대면 수업은 신청 시 옵션 선택</li>
+          </ul>
+          <div class="cta"><a class="btn btn-ghost" href="https://smartstore.naver.com/upgrademommy" target="_blank" rel="noopener">신청·안내 보기</a></div>
+        </article>
+
+        <article class="card">
+          <span class="role" style="color:var(--blue);background:var(--blue-t)">상담</span>
+          <h4>60분 1:1 화면공유 상담</h4>
+          <p class="sub">지금 막힌 것 하나만 빠르게</p>
+          <div class="spec"><b>60분</b><span>화면공유 진단</span></div>
+          <ul class="feats">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>화면공유로 60분 진행</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>결과물 1개 함께 완성</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>7일간 피드백 2회</li>
+          </ul>
+          <div class="cta"><a class="btn btn-violet" href="https://open.kakao.com/o/s1mUtsVi" target="_blank" rel="noopener">카톡으로 문의</a></div>
+        </article>
+      </div>
+
+      <p class="note-line">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01"/><path d="M11 12h1v5h1"/></svg>
+        <span class="note-txt">수강료와 일정은 <strong>스마트스토어 상품 페이지·신청서</strong>에서 확인하실 수 있어요. 1주·2주 코칭은 신청할 때 <strong>수업 방식</strong>에서 [온라인 ZOOM] 또는 [오프라인 대면]을 골라 주세요.</span>
+      </p>
+
+      <div class="cafe-band" style="margin-top:16px">
+        <div>
+          <h4><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5V5a2 2 0 0 1 2-2h13v18H6.5A2.5 2.5 0 0 0 4 19.5z"/><path d="M8 7h7"/></svg>수업 전에 궁금한 점은 카페에서</h4>
+          <p>수업 안내와 준비물, 자주 묻는 질문을 카페 <strong>강의 · 코칭 안내</strong> 게시판에 모아 두었어요.</p>
+        </div>
+        <a class="btn btn-ghost" href="https://cafe.naver.com/grayzm8t0" target="_blank" rel="noopener">카페에서 보기</a>
+      </div>
+
+      <div class="acc">
+        <details>
+          <summary>수업은 이렇게 진행돼요 <span class="plus" aria-hidden="true"></span></summary>
+          <div class="body">
+            <p>신청 전에 카카오톡이나 메일로 지금 상황과 배우고 싶은 것을 먼저 여쭤봐요. 그 내용을 바탕으로 수업에서 다룰 것과 결과물을 정하고, 수업이 끝나면 피드백 기간 동안 질문하실 수 있습니다.</p>
+            <ul>
+              <li>온라인은 ZOOM으로 진행하고, 화면을 함께 보면서 직접 따라 해 보는 방식이에요.</li>
+              <li>대면 수업은 화성 향남 인근에서 가능하고, 수업 방식 옵션으로 추가 결제해 주시면 됩니다.</li>
+              <li>수업에서 다룬 내용은 한 번 더 짚어 드리고, 질문은 수업 중에 바로 받아요.</li>
+            </ul>
+          </div>
+        </details>
+        <details>
+          <summary>취소 · 환불 규정 <span class="plus" aria-hidden="true"></span></summary>
+          <div class="body">
+            <p>수업 시작 10일 전까지는 전액 환불해 드려요. 그 이후에는 개별 강의 준비가 시작되어 취소·환불이 어렵습니다.</p>
+            <p>일정을 옮기고 싶으시면 수업 전에 편하게 말씀해 주세요. 가능한 날짜로 다시 잡아 드립니다.</p>
+          </div>
+        </details>
+        <details>
+          <summary>어떤 걸 배울 수 있나요? <span class="plus" aria-hidden="true"></span></summary>
+          <div class="body">
+            <ul>
+              <li>ChatGPT·생성형 AI 첫 사용, 질문 잘 하는 법</li>
+              <li>인스타그램·블로그 글감과 문구 만들기</li>
+              <li>릴스·쇼츠 기획하고 영상 만들기</li>
+              <li>상세페이지·썸네일 이미지 만들기</li>
+              <li>업무 문서·정리·요약 자동화</li>
+              <li>AI로 내 소개·가게 소개 웹페이지 만들기</li>
+              <li>살림·육아·여행·번역처럼 일상에 쓰는 AI</li>
+            </ul>
+            <p>이 외에 필요한 게 있으면 편하게 말씀해 주세요. 수업에서 다루는 게 없으면 미리 알려 드려요.</p>
+          </div>
+        </details>
+      </div>
+    </div>
+
+    <!-- ---------- panel 2: 후기 ---------- -->
+    <div class="panel" id="panel-review" role="tabpanel" aria-labelledby="tab-review" tabindex="0">
+      <div class="panel-lead">
+        <div>
+          <h3>출강에서도, 클래스에서도</h3>
+          <p>기관 출강과 1:1 클래스에서 들려온 이야기입니다. 실제 후기는 네이버 카페의 <strong>수강 후기</strong>와 <strong>출강 · 강의 기록</strong> 게시판에 차곡차곡 쌓여 있어요.</p>
+        </div>
+        <a class="btn btn-ghost btn-sm" href="https://cafe.naver.com/grayzm8t0" target="_blank" rel="noopener">카페 수강 후기 보기
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5"/></svg>
+        </a>
+      </div>
+
+      <h4 style="font-size:16px;font-weight:800;letter-spacing:-.02em;color:var(--ink-2);display:flex;align-items:center;gap:8px;margin:6px 0 12px"><span style="width:6px;height:6px;border-radius:50%;background:var(--blue);display:inline-block"></span>수강 후기</h4>
+
+      <div class="grid g3">
+        <article class="card review">
+          <span class="tag-sample">후기 예시</span>
+          <p class="quotes">휴대폰으로 영상 만드는 게 제일 어려웠는데, 수업에서 순서대로 따라 하니까 혼자서 한 편을 끝냈어요. 만든 걸 아이한테 보여 줬더니 좋아하더라고요.</p>
+          <div class="who"><span class="av" aria-hidden="true">릴</span><span>릴스·숏폼 수업 · 원데이 클래스</span></div>
+        </article>
+        <article class="card review">
+          <span class="tag-sample">후기 예시</span>
+          <p class="quotes">나이 들어서 컴퓨터는 포기했었어요. 선생님이 한 단계씩 멈춰 서서 기다려 주셔서 끝까지 할 수 있었습니다. 집에 가서도 다시 켜 봤어요.</p>
+          <div class="who"><span class="av" aria-hidden="true">첫</span><span>왕초보 AI 첫걸음 · 기관 출강</span></div>
+        </article>
+        <article class="card review">
+          <span class="tag-sample">후기 예시</span>
+          <p class="quotes">가게 홍보 글 쓰는 데 매번 한 시간씩 걸렸는데, 이제는 10분 만에 올릴 수 있어요. 제 가게 이야기로 예시를 만들어 주셔서 바로 써먹었습니다.</p>
+          <div class="who"><span class="av" aria-hidden="true">글</span><span>글감·문구 만들기 · 1주 집중 코칭</span></div>
+        </article>
+      </div>
+
+      <p class="note-line">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01"/><path d="M11 12h1v5h1"/></svg>
+        <span class="note-txt">위 카드는 디자인을 보여 드리기 위한 <strong>예시</strong>입니다. 실제 수강생 이름과 후기는 카페 <strong>수강 후기</strong> 게시판에서 확인하실 수 있어요.</span>
+      </p>
+
+      <h4 style="font-size:16px;font-weight:800;letter-spacing:-.02em;color:var(--ink-2);display:flex;align-items:center;gap:8px;margin:26px 0 12px"><span style="width:6px;height:6px;border-radius:50%;background:var(--ink);display:inline-block"></span>출강 후기</h4>
+
+      <div class="grid g2">
+        <article class="card review">
+          <span class="tag-sample">후기 예시</span>
+          <p class="quotes">어르신 수업이라 걱정했는데, 화면을 크게 띄워 주시고 한 분씩 옆에 와서 같이 눌러 주셔서 다들 한 번씩은 직접 해 보셨어요. 다음 달에도 불러 달라고 했습니다.</p>
+          <div class="who"><span class="av" aria-hidden="true">복</span><span>복지관 출강 · 담당자</span></div>
+        </article>
+        <article class="card review">
+          <span class="tag-sample">후기 예시</span>
+          <p class="quotes">도서관 프로그램으로 신청했는데 준비물 안내부터 수업 자료까지 미리 정리해 주셔서 진행이 편했습니다. 참석자 만족도도 높았어요.</p>
+          <div class="who"><span class="av" aria-hidden="true">도</span><span>도서관 출강 · 담당자</span></div>
+        </article>
+      </div>
+
+      <p class="note-line">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10l9-7 9 7"/><path d="M5 10v10h14V10"/></svg>
+        <span class="note-txt">출강 기록과 현장 사진은 카페 <strong>출강 · 강의 기록</strong> 게시판에 정리해 두었습니다.</span>
+      </p>
+
+      <div class="cafe-band">
+        <div>
+          <h4><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5V5a2 2 0 0 1 2-2h13v18H6.5A2.5 2.5 0 0 0 4 19.5z"/><path d="M8 7h7"/></svg>네이버 카페 › 수강 후기 · 출강 · 강의 기록</h4>
+          <p>왕초보 AI 쉽게 배우기｜업글미 — 수강 후기와 출강 기록을 게시판별로 모아 두었어요.</p>
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap">
+          <a class="btn btn-primary" href="https://cafe.naver.com/grayzm8t0" target="_blank" rel="noopener">수강 후기 보기</a>
+          <a class="btn btn-ghost" href="https://cafe.naver.com/grayzm8t0" target="_blank" rel="noopener">출강 기록 보기</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ---------- panel 5: 녹화본 · 영상 ---------- -->
+    <div class="panel" id="panel-record" role="tabpanel" aria-labelledby="tab-record" tabindex="0">
+      <div class="panel-lead">
+        <div>
+          <h3>놓친 수업은 다시 보고, 짧게는 영상으로</h3>
+          <p>정규 강의와 출강에서 다룬 내용을 녹화본으로 남겨 두었고, 무료 꿀팁 영상도 이 자리에 모아 둘 예정이에요. 카페에 가입하고 등업하면 <strong>출강 · 강의 기록</strong> 게시판에서 다시 보실 수 있습니다.</p>
+        </div>
+        <a class="btn btn-ghost btn-sm" href="https://cafe.naver.com/grayzm8t0" target="_blank" rel="noopener">카페에서 보기
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5"/></svg>
+        </a>
+      </div>
+
+      <div class="grid g3">
+        <article class="card tool">
+          <span class="ico violet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="13" rx="3"/><path d="M10 9.5l5 2.5-5 2.5z"/><path d="M8 21h8"/></svg></span>
+          <h4>강의 녹화본 다시보기</h4>
+          <p>정규 강의에서 다룬 내용을 순서대로 다시 볼 수 있어요. 수업 들은 날 놓친 부분을 채우기에 좋아요.</p>
+          <a class="go" href="https://cafe.naver.com/grayzm8t0" target="_blank" rel="noopener">카페 › 출강 · 강의 기록 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a>
+          <a class="stretch" href="https://cafe.naver.com/grayzm8t0" target="_blank" rel="noopener" aria-label="카페 출강 · 강의 기록 게시판으로 이동"></a>
+        </article>
+
+        <article class="card tool">
+          <div class="video-slot" aria-hidden="true"><span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5l11 6.5-11 6.5z"/></svg></span><span class="slot-tag">영상 자리</span></div>
+          <h4>무료 꿀팁 영상</h4>
+          <p>1분 안팎으로 만든 AI 꿀팁 영상을 이 자리에 모을 예정이에요. 지금은 인스타그램에서 먼저 보실 수 있습니다.</p>
+          <a class="go" href="https://www.instagram.com/upgle.me/" target="_blank" rel="noopener">@upgle.me에서 보기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a>
+          <a class="stretch" href="https://www.instagram.com/upgle.me/" target="_blank" rel="noopener" aria-label="인스타그램 @upgle.me로 이동"></a>
+        </article>
+
+        <article class="card tool">
+          <span class="ico green"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.4 6.2L21 11.5l-6.6 2.3L12 20l-2.4-6.2L3 11.5l6.6-2.3L12 3z"/></svg></span>
+          <h4>처음 오셨다면 이 순서로</h4>
+          <p>카페 가입 → 가입인사 → 댓글·방문 남기기. 등업되면 녹화본과 꿀팁 게시판이 열려요.</p>
+          <a class="go" href="https://cafe.naver.com/grayzm8t0" target="_blank" rel="noopener">카페 가입하러 가기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a>
+          <a class="stretch" href="https://cafe.naver.com/grayzm8t0" target="_blank" rel="noopener" aria-label="네이버 카페로 이동"></a>
+        </article>
+      </div>
+
+      <div class="acc">
+        <details>
+          <summary>녹화본은 누구나 볼 수 있나요? <span class="plus" aria-hidden="true"></span></summary>
+          <div class="body">
+            <p>카페에 가입하고 등업을 마친 분께 열려요. 가입인사 한 번, 댓글이나 방문 한 번 남기면 등업됩니다.</p>
+            <p>수업을 들으신 분이면 카페에서 알려 주시면 녹화본 위치를 바로 안내해 드려요.</p>
+          </div>
+        </details>
+      </div>
+    </div>
+
+    <!-- ---------- panel 4: 꿀팁 ---------- -->
+    <div class="panel" id="panel-tips" role="tabpanel" aria-labelledby="tab-tips" tabindex="0">
+      <div class="panel-lead">
+        <div>
+          <h3>오늘 바로 써먹는 AI 꿀팁</h3>
+          <p>가입 없이 바로 쓰는 무료 도구와, 카페에 매일 올라오는 꿀팁을 모았어요.</p>
+        </div>
+        <a class="btn btn-primary btn-sm" href="https://rbh01061121-collab.github.io/upgleme-sns/" target="_blank" rel="noopener">무료 툴 바로 쓰기
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5"/></svg>
+        </a>
+      </div>
+
+      <div class="grid g3">
+        <article class="card tool feature">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4"/><path d="M12 18v4"/><path d="M4.9 4.9l2.8 2.8"/><path d="M16.3 16.3l2.8 2.8"/><path d="M2 12h4"/><path d="M18 12h4"/><path d="M4.9 19.1l2.8-2.8"/><path d="M16.3 7.7l2.8-2.8"/></svg></span>
+          <span class="badge-mini">무료 · 가입 없음</span>
+          <h4>업글미 글감 공장</h4>
+          <p>업종만 넣으면 일주일치 SNS 글감 7개가 나와요. 가게 홍보, 블로그, 인스타 글 쓸 때 바로 써먹는 웹 도구입니다.</p>
+          <a class="go" href="https://rbh01061121-collab.github.io/upgleme-sns/" target="_blank" rel="noopener">바로 써 보기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a>
+          <a class="stretch" href="https://rbh01061121-collab.github.io/upgleme-sns/" target="_blank" rel="noopener" aria-label="업글미 글감 공장 열기"></a>
+        </article>
+
+        <article class="card tool">
+          <span class="ico gold"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 21h4"/><path d="M12 3a6 6 0 0 0-3.6 10.8c.7.6 1.1 1.3 1.3 2.2h4.6c.2-.9.6-1.6 1.3-2.2A6 6 0 0 0 12 3z"/></svg></span>
+          <h4>업글미 꿀팁</h4>
+          <p>매일 하나씩 올라오는 AI 사용 팁. 질문 문장, 이미지 만들기, 문서 정리처럼 바로 쓰는 법을 짧게 정리해요.</p>
+          <a class="go" href="https://cafe.naver.com/grayzm8t0" target="_blank" rel="noopener">카페 › 업글미 꿀팁 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a>
+          <a class="stretch" href="https://cafe.naver.com/grayzm8t0" target="_blank" rel="noopener" aria-label="카페 업글미 꿀팁 게시판으로 이동"></a>
+        </article>
+
+        <article class="card tool">
+          <span class="ico green"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 9.3 9.3 0 0 1-3.3-.6L3 21l1.8-5.1A8.2 8.2 0 0 1 3 11.5C3 6.9 7 3 12 3s9 3.9 9 8.5z"/></svg></span>
+          <h4>질문은 카톡으로</h4>
+          <p>팁을 보다가 막히면 카카오톡 오픈채팅에 남겨 주세요. 제가 확인하고 답변 드립니다.</p>
+          <a class="go" href="https://open.kakao.com/o/s1mUtsVi" target="_blank" rel="noopener">오픈채팅 들어가기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a>
+          <a class="stretch" href="https://open.kakao.com/o/s1mUtsVi" target="_blank" rel="noopener" aria-label="카카오톡 오픈채팅으로 이동"></a>
+        </article>
+      </div>
+
+      <p class="note-line">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.4 6.2L21 11.5l-6.6 2.3L12 20l-2.4-6.2L3 11.5l6.6-2.3L12 3z"/></svg>
+        글감 공장은 설치도, 회원가입도 필요 없어요. 휴대폰 브라우저에서도 그대로 쓸 수 있습니다.
+      </p>
+
+      <h4 style="font-size:16px;font-weight:800;letter-spacing:-.02em;color:var(--ink-2);display:flex;align-items:center;gap:8px;margin:26px 0 0"><span style="width:6px;height:6px;border-radius:50%;background:var(--muted);display:inline-block"></span>이렇게 물어보면 좋아요</h4>
+      <div class="prompts">
+        <div class="prompt">
+          <small>가게 홍보</small>
+          <p>&ldquo;우리 가게 신메뉴를 소개하는 인스타 글을 3줄로 써 줘. 말투는 다정하게.&rdquo;</p>
+        </div>
+        <div class="prompt">
+          <small>사진·이미지</small>
+          <p>&ldquo;이 사진을 인스타에 올릴 수 있게 보정하는 순서를 알려 줘.&rdquo;</p>
+        </div>
+        <div class="prompt">
+          <small>아이 숙제</small>
+          <p>&ldquo;초등 5학년이 이해할 수 있게 태양계를 설명해 줘.&rdquo;</p>
+        </div>
+      </div>
+
+      <div class="acc">
+        <details>
+          <summary>AI를 처음 쓸 때 이것만 지켜 주세요 <span class="plus" aria-hidden="true"></span></summary>
+          <div class="body">
+            <ul>
+              <li>내 상황을 한 줄 더 적어 주세요. &ldquo;40대 주부, 가게 홍보&rdquo;처럼 알려 주면 답이 확 달라져요.</li>
+              <li>마음에 안 들면 &ldquo;더 짧게&rdquo;, &ldquo;더 쉽게&rdquo;, &ldquo;예시 3개로&rdquo;라고 다시 말하면 됩니다.</li>
+              <li>숫자·날짜·사실은 한 번 더 확인하세요. AI는 그럴듯하게 틀릴 때가 있어요.</li>
+              <li>주민등록번호·계좌번호 같은 개인정보는 넣지 마세요.</li>
+            </ul>
+          </div>
+        </details>
+      </div>
+    </div>
+
+    <!-- ---------- panel 5: 도서 ---------- -->
+    <div class="panel" id="panel-books" role="tabpanel" aria-labelledby="tab-books" tabindex="0">
+      <div class="panel-lead">
+        <div>
+          <h3>글로 먼저 만나고 싶다면</h3>
+          <p>콘텐츠로 돈을 만드는 과정을 담은 실용서와, 열 명이 함께 쓴 시집이 있어요. 전자책은 스마트스토어에서 바로 받으실 수 있습니다.</p>
+        </div>
+        <a class="btn btn-ghost btn-sm" href="https://smartstore.naver.com/upgrademommy" target="_blank" rel="noopener">전자책 보러 가기
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5"/></svg>
+        </a>
+      </div>
+
+      <div class="grid g2">
+        <article class="card">
+          <div class="book">
+            <div class="cover coral" aria-hidden="true">
+              <span class="c-top">ESSAY · PRACTICAL</span>
+              <span class="c-title">콘텐츠가<br>돈이 되는<br>시대</span>
+              <span class="c-bot">더로드</span>
+            </div>
+            <div>
+              <h4>『콘텐츠가 돈이 되는 시대』</h4>
+              <p class="meta">더로드 · 종이책</p>
+              <p>글과 영상으로 내 이름을 알리고, 그것이 일이 되게 만드는 과정을 담은 실용서입니다. 콘텐츠를 처음 시작하는 분께 필요한 이야기를 담았어요.</p>
+              <div class="tags"><span>실용서</span><span>콘텐츠</span><span>1인 사업</span></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="book">
+            <div class="cover violet" aria-hidden="true">
+              <span class="c-top">10인 공저 시집</span>
+              <span class="c-title">인생<br>계절</span>
+              <span class="c-bot">진리북스</span>
+            </div>
+            <div>
+              <h4>『인생 계절』</h4>
+              <p class="meta">진리북스 · 10인 공저 시집</p>
+              <p>열 명의 시인이 계절을 주제로 함께 쓴 시집이에요. 그중 제 시 10편이 실려 있습니다. 릴스와 강의 뒤에서 쓰던 마음을 담았어요.</p>
+              <div class="tags"><span>시집</span><span>공저</span><span>창작</span></div>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="ebook-band">
+        <div>
+          <h4>전자책 5권 · 크몽 <span style="color:var(--blue)">해뷰리</span></h4>
+          <p>스마트스토어에서 PDF로 바로 받으실 수 있어요. 크몽에서는 <strong>해뷰리</strong>로 찾으시면 됩니다.</p>
+        </div>
+        <a class="btn btn-primary" href="https://smartstore.naver.com/upgrademommy" target="_blank" rel="noopener">스마트스토어에서 보기</a>
+      </div>
+
+      <div class="cafe-band">
+        <div>
+          <h4><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5V5a2 2 0 0 1 2-2h13v18H6.5A2.5 2.5 0 0 0 4 19.5z"/><path d="M8 7h7"/></svg>책 이야기와 새 소식은 카페에서</h4>
+          <p>출간 소식, 전자책 업데이트, 독자 질문은 카페 <strong>공지사항</strong>·<strong>질문 · 자유게시판</strong>에서 안내드려요.</p>
+        </div>
+        <a class="btn btn-ghost" href="https://cafe.naver.com/grayzm8t0" target="_blank" rel="noopener">카페에서 보기</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== contact ===== -->
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="ct-band reveal">
+      <h2>어디서부터 시작할지 모르겠다면,<br>편하게 물어보세요.</h2>
+      <p>지금 상황을 한두 줄만 알려 주시면 어떤 수업이 맞을지, 무료 도구로 먼저 해 볼 수 있는지 같이 정리해 드려요.</p>
+      <div class="ct-actions">
+        <a class="btn btn-primary" href="https://open.kakao.com/o/s1mUtsVi" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 9.3 9.3 0 0 1-3.3-.6L3 21l1.8-5.1A8.2 8.2 0 0 1 3 11.5C3 6.9 7 3 12 3s9 3.9 9 8.5z"/></svg>
+          카카오톡 오픈채팅
+        </a>
+        <a class="btn btn-ghost" href="mailto:ryeoni400@naver.com">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3.5 7l8.5 6 8.5-6"/></svg>
+          ryeoni400@naver.com
+        </a>
+        <button class="btn btn-ghost" id="copyMail" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2.5"/><path d="M15 5.5A2.5 2.5 0 0 0 12.5 3H5.5A2.5 2.5 0 0 0 3 5.5v7A2.5 2.5 0 0 0 5.5 15"/></svg>
+          메일 주소 복사
+        </button>
+      </div>
+      <div class="ct-links">
+        <a href="https://www.instagram.com/upgle.me/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>@upgle.me</a>
+        <a href="https://cafe.naver.com/grayzm8t0" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5V5a2 2 0 0 1 2-2h13v18H6.5A2.5 2.5 0 0 0 4 19.5z"/><path d="M8 7h7"/></svg>네이버 카페</a>
+        <a href="https://smartstore.naver.com/upgrademommy" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2l-3 5h18l-3-5z"/><path d="M3 7v13h18V7"/><path d="M9 20v-6h6v6"/></svg>스마트스토어</a>
+        <a href="#lecture"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10l9-7 9 7"/><path d="M5 10v10h14V10"/></svg>기관 출강 문의</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ===== footer ===== -->
+<footer class="ft">
+  <div class="wrap">
+    <div class="ft-top">
+      <div class="ft-brand">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V13"/><path d="M10 19V9"/><path d="M16 19V5"/><path d="M20 7l-4-3"/></svg></span>
+        <span><b>업글미</b><small>UPGLE.ME</small></span>
+      </div>
+      <nav class="ft-nav" aria-label="바닥 메뉴">
+        <a href="#menu" data-tab="class">1:1 클래스 &amp; 상담</a>
+        <a href="#menu" data-tab="review">출강 · 수강 후기</a>
+        <a href="#menu" data-tab="tips">꿀팁</a>
+        <a href="#menu" data-tab="books">도서 &amp; 전자책</a>
+        <a href="#menu" data-tab="record">강의 녹화본 · 영상</a>
+        <a href="#lecture">기관 · 기업 출강</a>
+      </nav>
+    </div>
+    <div class="ft-info">
+      <span><b>상호</b> 업글미 · <b>대표</b> 박유련</span>
+      <span><b>사업자등록번호</b> 330-05-01958</span>
+      <span><b>이메일</b> ryeoni400@naver.com · <b>인스타그램</b> @upgle.me</span>
+    </div>
+    <div class="ft-bot">
+      <span>© 2026 업글미 UPGLE.ME. All rights reserved.</span>
+      <span>나를 알고 성장해서 내가 원하는 삶으로</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- header shadow ---------- */
+  var hd = document.getElementById('hd');
+  var onScroll = function(){
+    if (window.scrollY > 8) hd.classList.add('is-stuck');
+    else hd.classList.remove('is-stuck');
+  };
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  /* ---------- tabs ---------- */
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('[role="tab"][data-tab]'));
+  var panels = {
+    class: document.getElementById('panel-class'),
+    review: document.getElementById('panel-review'),
+    record: document.getElementById('panel-record'),
+    tips: document.getElementById('panel-tips'),
+    books: document.getElementById('panel-books')
+  };
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav a[data-tab]'));
+  var order = ['class','review','tips','books','record'];
+  var current = 'class';
+
+  function activate(name, opts){
+    if (!panels[name]) return;
+    current = name;
+    order.forEach(function(k){
+      var t = document.getElementById('tab-' + k);
+      var p = panels[k];
+      var on = (k === name);
+      if (t) {
+        t.setAttribute('aria-selected', on ? 'true' : 'false');
+        t.tabIndex = on ? 0 : -1;
+      }
+      if (p) p.classList.toggle('is-active', on);
+    });
+    navLinks.forEach(function(a){
+      if (a.getAttribute('data-tab') === name) a.setAttribute('aria-current','true');
+      else a.removeAttribute('aria-current');
+    });
+    if (opts && opts.focus) {
+      var t = document.getElementById('tab-' + name);
+      if (t) t.focus({preventScroll:true});
+    }
+    var tabEl = document.getElementById('tab-' + name);
+    var bar = document.querySelector('.tabs');
+    if (tabEl && bar && bar.scrollWidth > bar.clientWidth + 4) {
+      var left = tabEl.offsetLeft - (bar.clientWidth - tabEl.offsetWidth) / 2;
+      if (bar.scrollTo) bar.scrollTo({left: Math.max(0, left), behavior: 'smooth'});
+    }
+  }
+
+  tabs.forEach(function(tab){
+    tab.addEventListener('click', function(){ activate(tab.getAttribute('data-tab')); });
+    tab.addEventListener('keydown', function(e){
+      var i = order.indexOf(tab.getAttribute('data-tab'));
+      var next = null;
+      if (e.key === 'ArrowRight') next = order[(i + 1) % order.length];
+      else if (e.key === 'ArrowLeft') next = order[(i - 1 + order.length) % order.length];
+      else if (e.key === 'Home') next = order[0];
+      else if (e.key === 'End') next = order[order.length - 1];
+      if (next) { e.preventDefault(); activate(next, {focus:true}); }
+    });
+  });
+
+  /* ---------- links that switch tab (and jump to a block) ---------- */
+  Array.prototype.slice.call(document.querySelectorAll('[data-tab]')).forEach(function(el){
+    if (el.getAttribute('role') === 'tab') return;
+    el.addEventListener('click', function(e){
+      var name = el.getAttribute('data-tab');
+      if (panels[name]) activate(name);
+      var targetId = el.getAttribute('data-scroll');
+      if (targetId) {
+        var target = document.getElementById(targetId);
+        if (target) {
+          e.preventDefault();
+          if (history.replaceState) history.replaceState(null, '', '#menu-' + name);
+          window.requestAnimationFrame(function(){
+            target.scrollIntoView({behavior:'smooth', block:'start'});
+          });
+        }
+      }
+    });
+  });
+
+  /* ---------- drawer ---------- */
+  var drawer = document.getElementById('drawer');
+  var burger = document.getElementById('burger');
+  var lastFocus = null;
+
+  function openDrawer(){
+    lastFocus = document.activeElement;
+    drawer.setAttribute('data-open','true');
+    burger.setAttribute('aria-expanded','true');
+    document.body.style.overflow = 'hidden';
+    var x = drawer.querySelector('.drawer-x');
+    if (x) x.focus();
+  }
+  function closeDrawer(){
+    drawer.setAttribute('data-open','false');
+    burger.setAttribute('aria-expanded','false');
+    document.body.style.overflow = '';
+    if (lastFocus) lastFocus.focus({preventScroll:true});
+  }
+  if (burger) burger.addEventListener('click', openDrawer);
+  Array.prototype.slice.call(document.querySelectorAll('[data-close]')).forEach(function(el){
+    el.addEventListener('click', function(){
+      if (drawer.getAttribute('data-open') === 'true') closeDrawer();
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape' && drawer.getAttribute('data-open') === 'true') closeDrawer();
+  });
+
+  /* ---------- copy email ---------- */
+  var copyBtn = document.getElementById('copyMail');
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+  if (copyBtn) {
+    copyBtn.addEventListener('click', function(){
+      var mail = 'ryeoni400@naver.com';
+      function done(){ showToast('메일 주소를 복사했어요 · ' + mail); }
+      function fallback(){
+        var ta = document.createElement('textarea');
+        ta.value = mail;
+        ta.setAttribute('readonly','');
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); done(); }
+        catch (err) { showToast('복사가 안 되면 ' + mail + ' 로 보내 주세요'); }
+        document.body.removeChild(ta);
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(mail).then(done).catch(fallback);
+      } else { fallback(); }
+    });
+  }
+
+  /* ---------- reveal on scroll ---------- */
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var items = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+  function revealCheck(){
+    var vh = window.innerHeight || document.documentElement.clientHeight;
+    for (var i = items.length - 1; i >= 0; i--) {
+      var el = items[i];
+      var top = el.getBoundingClientRect().top;
+      if (top < vh * 0.92) { el.classList.add('in'); items.splice(i, 1); }
+    }
+  }
+  if (reduce) {
+    items.forEach(function(el){ el.classList.add('in'); });
+    items = [];
+  } else {
+    var ticking = false;
+    function onRevealScroll(){
+      if (ticking) return;
+      ticking = true;
+      window.requestAnimationFrame(function(){ revealCheck(); ticking = false; });
+    }
+    window.addEventListener('scroll', onRevealScroll, {passive:true});
+    window.addEventListener('resize', onRevealScroll);
+    window.addEventListener('load', revealCheck);
+    revealCheck();
+  }
+
+  /* ---------- hash deep link ---------- */
+  function readHash(){
+    var h = (location.hash || '').replace('#','');
+    if (h.indexOf('menu-') === 0) {
+      var name = h.slice(5);
+      if (panels[name]) { activate(name); }
+    }
+  }
+  window.addEventListener('hashchange', readHash);
+  readHash();
+
+  /* tab click writes hash without jumping */
+  tabs.forEach(function(tab){
+    tab.addEventListener('click', function(){
+      var name = tab.getAttribute('data-tab');
+      if (history.replaceState) history.replaceState(null, '', '#menu-' + name);
+    });
+  });
+})();
+</script>
+</body>
+</html>
