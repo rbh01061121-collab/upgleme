@@ -314,7 +314,13 @@ ul{margin:0;padding:0;list-style:none}
 @media (max-width:560px){.lec-foot{gap:8px 20px}}
 
 /* ---------- menu / tabs ---------- */
-.menu{background:var(--paper);padding:clamp(52px,6.4vw,92px) 0 clamp(44px,5.4vw,76px);border-top:1px solid var(--line)}
+/* 출강 배너 → 5개 메뉴: 아이보리로 한 번 끊고, 메뉴 헤더를 분명히 세운 뒤 흰 탭 영역 시작 */
+/* #menu 착지 위치: 헤더(76px) 바로 아래 84px — html scroll-padding-top(92px)이 같이 적용되므로 차감 */
+.menu{background:var(--paper);padding:0 0 clamp(44px,5.4vw,76px);border-top:1px solid var(--line);scroll-margin-top:calc(84px - 92px)}
+.menu-lead{background:var(--cream);padding:clamp(46px,6vw,84px) 0 clamp(32px,3.8vw,50px)}
+.menu-lead .sec-head{max-width:44em}
+.menu-lead .sec-head h2{margin-top:14px}
+.menu-body{padding-top:clamp(28px,3.4vw,44px)}
 .tabs{display:flex;gap:0;margin-top:36px;border-bottom:1px solid var(--line-2);overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
 .tabs::-webkit-scrollbar{display:none}
 .tab{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:0 3px 17px;margin-right:34px;border-bottom:3px solid transparent;margin-bottom:-1px;font-size:15.5px;font-weight:600;color:var(--muted);white-space:nowrap;letter-spacing:-.02em;transition:color .18s,border-color .18s}
@@ -586,7 +592,6 @@ html.js .reveal.in{opacity:1;transform:none}
     <a class="d-link" href="#menu" data-tab="tips" data-close>꿀팁 <i>→</i></a>
     <a class="d-link" href="#menu" data-tab="books" data-close>도서 &amp; 전자책 <i>→</i></a>
     <a class="d-link" href="#menu" data-tab="record" data-close>강의 녹화본 · 영상 <i>→</i></a>
-    <a class="d-link" href="#lecture" data-close>기관 · 기업 출강 <i>→</i></a>
     <a class="btn btn-primary" href="https://open.kakao.com/o/s1mUtsVi" target="_blank" rel="noopener">카카오톡으로 상담하기</a>
     <a class="btn btn-ghost" href="mailto:ryeoni400@naver.com">이메일 보내기</a>
     <p class="d-small">업글미 · 박유련<br>ryeoni400@naver.com</p>
@@ -853,13 +858,17 @@ html.js .reveal.in{opacity:1;transform:none}
 
 <!-- ===== menu tabs ===== -->
 <section class="menu" id="menu">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="kicker">MENU</span>
-      <h2>필요한 것만 골라 보세요</h2>
-      <p>배우고 싶은 것, 궁금한 것, 바로 써먹을 것을 메뉴에서 누르면 한 번에 보여 드려요.</p>
+  <div class="menu-lead">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">MENU</span>
+        <h2>필요한 것만 골라 보세요</h2>
+        <p>배우고 싶은 것, 궁금한 것, 바로 써먹을 것을 메뉴에서 누르면 한 번에 보여 드려요.</p>
+      </div>
     </div>
+  </div>
 
+  <div class="wrap menu-body">
     <div class="tabs" role="tablist" aria-label="업글미 메뉴">
       <button class="tab" role="tab" id="tab-class" aria-selected="true" aria-controls="panel-class" data-tab="class">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 4.5-9 4.5-9-4.5L12 3z"/><path d="M6 10.5V16c0 1.7 2.7 3 6 3s6-1.3 6-3v-5.5"/></svg>1:1 클래스 &amp; 상담
@@ -1343,7 +1352,6 @@ html.js .reveal.in{opacity:1;transform:none}
         <a href="#menu" data-tab="tips">꿀팁</a>
         <a href="#menu" data-tab="books">도서 &amp; 전자책</a>
         <a href="#menu" data-tab="record">강의 녹화본 · 영상</a>
-        <a href="#lecture">기관 · 기업 출강</a>
       </nav>
     </div>
     <div class="ft-info">
