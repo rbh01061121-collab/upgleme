@@ -240,13 +240,7 @@ ul{margin:0;padding:0;list-style:none}
 .avatar-col{display:flex;flex-direction:column;gap:14px}
 .avatar{position:relative;width:100%;aspect-ratio:4/5;border:1px solid #D8D1C4;border-radius:var(--r-s);background:linear-gradient(156deg,#FDFBF7 0%,#F8EFE9 56%,#F3E2DC 100%);display:grid;place-items:center;overflow:hidden}
 .avatar::after{content:"";position:absolute;inset:10px;border:1px solid rgba(153,27,27,.16);border-radius:3px;pointer-events:none}
-.avatar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.mono{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;text-align:center;padding:0 14px}
-.mono-top{font-size:10px;font-weight:800;letter-spacing:.34em;color:var(--cobalt)}
-.mono-name{font-size:34px;font-weight:800;letter-spacing:-.045em;color:var(--ink);margin-top:16px;line-height:1.15}
-.mono-rule{display:block;width:34px;height:2px;background:var(--sky);margin-top:18px;border-radius:2px}
-.mono-sub{margin-top:16px;font-size:9.5px;font-weight:700;letter-spacing:.2em;color:var(--muted);line-height:1.7}
-.avatar-note{font-size:11.5px;color:var(--muted);letter-spacing:-.01em;text-align:center}
+.avatar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top center}
 .name-sm{padding-top:2px}
 .name-sm b{font-size:19px;letter-spacing:-.03em;color:var(--ink);font-weight:800}
 .name-sm span{display:block;font-size:13px;color:var(--muted);margin-top:6px;line-height:1.55;letter-spacing:-.01em}
@@ -268,12 +262,8 @@ ul{margin:0;padding:0;list-style:none}
 @media (max-width:820px){
   .profile-card{grid-template-columns:minmax(0,1fr);gap:24px;padding:22px}
   .avatar-col{display:block}
-  .avatar{width:100%;aspect-ratio:16/8;margin-bottom:12px}
+  .avatar{width:100%;aspect-ratio:4/3;margin-bottom:12px}
   .avatar::after{inset:8px}
-  .mono-name{font-size:26px;margin-top:10px}
-  .mono-rule{margin-top:12px}
-  .mono-sub{margin-top:10px;font-size:8.5px}
-  .avatar-note{margin-bottom:16px;text-align:left}
   .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
   .stats li{padding:16px 14px 16px 0}
   .stats li:nth-child(2n){border-right:0;padding-left:16px}
@@ -401,6 +391,25 @@ ul{margin:0;padding:0;list-style:none}
 .review .who{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:14px}
 .review .who .av{width:30px;height:30px;border-radius:50%;border:1px solid var(--line-2);color:var(--green-800);display:grid;place-items:center;font-weight:700;font-size:12px;flex:none;background:var(--cream)}
 .tag-sample{position:absolute;right:18px;top:18px;font-size:11px;font-weight:600;letter-spacing:.04em;color:var(--muted);border:1px solid var(--line);border-radius:3px;padding:2px 8px;background:var(--cream)}
+
+/* v8 — 실제 사진 · 실제 후기 · 실제 표지 */
+.tag-kind{position:absolute;right:18px;top:18px;font-size:11px;font-weight:700;letter-spacing:.01em;color:var(--green-800);border:1px solid var(--line-2);border-radius:3px;padding:2px 8px;background:var(--cream);max-width:calc(100% - 120px);text-align:right;line-height:1.5}
+.shots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.shot{margin:0;position:relative;border:1px solid var(--line);border-radius:var(--r-m);overflow:hidden;background:#fff;box-shadow:0 1px 2px rgba(28,25,23,.04),0 12px 28px rgba(28,25,23,.06)}
+.shot img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;background:var(--cream-2)}
+.shot figcaption{padding:14px 18px 16px;font-size:14px;line-height:1.72;color:var(--body);word-break:keep-all;letter-spacing:-.01em}
+.shot figcaption b{display:block;font-size:14.5px;font-weight:800;color:var(--ink);letter-spacing:-.02em;margin-bottom:4px}
+@media (max-width:640px){.shots{grid-template-columns:minmax(0,1fr)}.shot figcaption{padding:12px 15px 14px;font-size:13.5px}}
+.case{display:flex;flex-direction:column;gap:14px}
+.case .tag-kind{position:static;align-self:flex-start;max-width:none;text-align:left;margin-bottom:2px}
+.case h4{font-size:17.5px;line-height:1.45;margin-top:2px}
+.case-flow{display:grid;gap:9px;flex:1}
+.case-flow div{background:var(--cream);border:1px solid var(--line);border-radius:var(--r-s);padding:12px 15px}
+.case-flow small{display:block;font-size:11px;font-weight:800;letter-spacing:.09em;color:var(--muted)}
+.case-flow p{font-size:14px;line-height:1.68;color:var(--ink-2);margin-top:4px;word-break:keep-all}
+.case-flow div:last-child{background:#fff;border-color:var(--line-2);border-left:3px solid var(--gold)}
+.case-flow div:last-child small{color:var(--green-800)}
+.case-note{font-size:13.5px;line-height:1.75;color:var(--muted);border-top:1px solid var(--line);padding-top:14px;word-break:keep-all}
 .cafe-band{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:center;background:var(--cream-2);border:1px solid var(--line-2);border-radius:var(--r-m);padding:26px 28px;margin-top:18px}
 .cafe-band h4{font-size:18px;letter-spacing:-.032em;font-weight:800;color:var(--ink);display:flex;align-items:center;gap:9px;line-height:1.45}
 .cafe-band h4 svg{color:var(--gold);flex:none}
@@ -442,6 +451,9 @@ ul{margin:0;padding:0;list-style:none}
 .cover.coral{background:linear-gradient(160deg,#DC2626,#7F1D1D)}
 .cover.violet{background:linear-gradient(160deg,#7F1D1D,#2B1416)}
 .cover.ink{background:linear-gradient(160deg,#1C1917,#4C0F12)}
+.cover-img{position:relative;aspect-ratio:2/2.86;border-radius:2px 5px 5px 2px;overflow:hidden;box-shadow:0 14px 30px rgba(28,25,23,.2);background:var(--cream-2)}
+.cover-img::after{content:"";position:absolute;left:0;top:0;bottom:0;width:7px;background:linear-gradient(90deg,rgba(0,0,0,.2),rgba(0,0,0,0));pointer-events:none}
+.cover-img img{display:block;width:100%;height:100%;object-fit:cover}
 .book h4{font-size:19px;letter-spacing:-.032em;font-weight:800;line-height:1.45;color:var(--ink)}
 .book .meta{font-size:13px;color:var(--muted);margin-top:7px}
 .book p{font-size:14.5px;color:var(--body);margin-top:13px;line-height:1.8;word-break:keep-all}
@@ -452,6 +464,10 @@ ul{margin:0;padding:0;list-style:none}
   .cover{padding:12px 10px}
   .cover .c-title{font-size:14px}
   .cover .c-top,.cover .c-bot{font-size:8px}
+}
+@media (max-width:520px){
+  .book{grid-template-columns:minmax(0,1fr);gap:14px}
+  .cover,.cover-img{width:126px}
 }
 .ebook-band{margin-top:18px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:18px;align-items:center;background:var(--cream);border:1px solid var(--line-2);border-radius:var(--r-m);padding:26px 28px}
 .ebook-band h4{font-size:18.5px;letter-spacing:-.032em;font-weight:800;color:var(--ink)}
@@ -761,15 +777,8 @@ html.js .reveal.in{opacity:1;transform:none}
     <div class="profile-card reveal">
       <div class="avatar-col">
         <div class="avatar">
-          <!-- 실제 사진을 넣으실 때: 아래 .mono 묶음을 지우고 <img src="profile.jpg" alt="업글미 박유련"> 를 넣으면 됩니다 -->
-          <span class="mono" role="img" aria-label="업글미 박유련 프로필 사진 자리">
-            <span class="mono-top">UPGLE.ME</span>
-            <span class="mono-name">박유련</span>
-            <span class="mono-rule" aria-hidden="true"></span>
-            <span class="mono-sub">STUDIO PORTRAIT</span>
-          </span>
+          <img src="assets/profile.jpg" alt="박유련(해뷰리) 강사 프로필 사진" width="720" height="900" decoding="async">
         </div>
-        <p class="avatar-note">프로필 사진 등록 예정</p>
         <div class="name-sm"><b>박유련(해뷰리)</b><span>업글미 대표 | 왕초보 AI 강사 · 작가</span></div>
       </div>
 
@@ -1053,56 +1062,70 @@ html.js .reveal.in{opacity:1;transform:none}
       <div class="panel-lead">
         <div>
           <h3>출강에서도, 클래스에서도</h3>
-          <p>기관 출강과 1:1 클래스에서 들려온 이야기입니다. 실제 후기는 네이버 카페의 <strong>수강 후기</strong>와 <strong>출강 · 강의 기록</strong> 게시판에 차곡차곡 쌓여 있어요.</p>
+          <p>기관 출강과 1:1 클래스에서 실제로 오간 이야기입니다. 수업을 마친 뒤 수강생과 담당자께서 남겨 주신 말씀을 그대로 옮겼어요. 더 많은 후기는 네이버 카페의 <strong>수강 후기</strong>와 <strong>출강 · 강의 기록</strong> 게시판에 쌓여 있습니다.</p>
         </div>
         <a class="btn btn-ghost btn-sm" href="https://cafe.naver.com/grayzm8t0" target="_blank" rel="noopener">카페 수강 후기 보기
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5"/></svg>
         </a>
       </div>
 
-      <h4 style="font-size:16px;font-weight:800;letter-spacing:-.02em;color:var(--ink-2);display:flex;align-items:center;gap:8px;margin:6px 0 12px"><span style="width:6px;height:6px;border-radius:50%;background:var(--blue);display:inline-block"></span>수강 후기</h4>
+      <h4 class="block-title"><span class="dotn"></span>강의 현장</h4>
 
-      <div class="grid g3">
+      <div class="shots">
+        <figure class="shot">
+          <img src="assets/class_01.jpg" alt="향남 모두누림센터 「AI 꽃중년」 수업에서 수강생들이 컴퓨터로 ChatGPT를 실습하는 모습" width="1200" height="900" decoding="async">
+          <figcaption><b>향남 모두누림센터 · AI 꽃중년</b>2026.06.23 · 컴퓨터실에서 ChatGPT를 직접 켜고 질문을 만들어 봤습니다.</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="assets/class_03.jpg" alt="화성시 사람책 강연에서 박유련 강사가 발표하는 모습" width="900" height="675" loading="lazy" decoding="async">
+          <figcaption><b>화성시 사람책 강연</b>2026.10.07 · 사람책으로 나선 박유련이 AI와 콘텐츠로 일하게 된 과정을 이야기했습니다.</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="assets/class_05.jpg" alt="한국에너지정보문화재단 교육에서 수강생들이 노트북으로 캡컷과 캔바를 실습하는 모습" width="900" height="675" loading="lazy" decoding="async">
+          <figcaption><b>한국에너지정보문화재단</b>2026.09 · 캡컷과 캔바로 AI 영상·이미지를 만드는 실습 수업입니다.</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="assets/class_06.jpg" alt="향남 복합문화도서관 수업에서 '누구세요' 공식으로 감사 인사를 만드는 화면" width="900" height="675" loading="lazy" decoding="async">
+          <figcaption><b>향남 복합문화도서관</b>「누구세요」 공식으로 AI에게 인사하는 법을 배운 수업입니다.</figcaption>
+        </figure>
+      </div>
+
+      <h4 class="block-title"><span class="dotn"></span>수강생 · 담당자 후기</h4>
+
+      <div class="grid g2">
         <article class="card review">
-          <span class="tag-sample">후기 예시</span>
-          <p class="quotes">휴대폰으로 영상 만드는 게 제일 어려웠는데, 수업에서 순서대로 따라 하니까 혼자서 한 편을 끝냈어요. 만든 걸 아이한테 보여 줬더니 좋아하더라고요.</p>
-          <div class="who"><span class="av" aria-hidden="true">릴</span><span>릴스·숏폼 수업 · 원데이 클래스</span></div>
+          <span class="tag-kind">기관 담당자</span>
+          <p class="quotes">너무 잘해 주셨어요. 다음에 또 뵙겠습니다. 다른 곳에도 많이 알려 드릴게요.</p>
+          <div class="who"><span class="av" aria-hidden="true">담</span><span>향남 모두누림센터 교육 담당자 · 재섭외 약속</span></div>
         </article>
         <article class="card review">
-          <span class="tag-sample">후기 예시</span>
-          <p class="quotes">나이 들어서 컴퓨터는 포기했었어요. 선생님이 한 단계씩 멈춰 서서 기다려 주셔서 끝까지 할 수 있었습니다. 집에 가서도 다시 켜 봤어요.</p>
-          <div class="who"><span class="av" aria-hidden="true">첫</span><span>왕초보 AI 첫걸음 · 기관 출강</span></div>
+          <span class="tag-kind">1:1 코칭</span>
+          <p class="quotes">1:1 코칭이 자유롭게 질문하기 좋았어요. 주제를 정하고 글쓰기 팁 등 평소 궁금한 점도… 감사합니다.</p>
+          <div class="who"><span class="av" aria-hidden="true">설</span><span>1:1 코칭 수강생 · 강의 후 설문</span></div>
         </article>
-        <article class="card review">
-          <span class="tag-sample">후기 예시</span>
-          <p class="quotes">가게 홍보 글 쓰는 데 매번 한 시간씩 걸렸는데, 이제는 10분 만에 올릴 수 있어요. 제 가게 이야기로 예시를 만들어 주셔서 바로 써먹었습니다.</p>
-          <div class="who"><span class="av" aria-hidden="true">글</span><span>글감·문구 만들기 · 1주 집중 코칭</span></div>
+        <article class="card case">
+          <span class="tag-kind">1인 사장님</span>
+          <h4>자영업 대표의 첫 게시글, 조회수 1,000회</h4>
+          <div class="case-flow">
+            <div><small>수업 전</small><p>SNS를 어떻게 활용해야 할지 어려웠습니다.</p></div>
+            <div><small>수업 후</small><p>첫 게시글 조회수 1,000회 이상, 댓글 약 20개.</p></div>
+          </div>
+          <p class="case-note">스레드 활용법과 고객 관점 글쓰기, AI 콘텐츠 기획을 함께 연습한 자영업 대표님 사례입니다.</p>
+        </article>
+        <article class="card case">
+          <span class="tag-kind">향남 복합문화도서관</span>
+          <h4>80대 어르신의 첫 AI 수업</h4>
+          <div class="case-flow">
+            <div><small>수업 전</small><p>AI 앱을 한 번도 써 본 적 없는 시니어</p></div>
+            <div><small>수업 후</small><p>가입부터 궁금한 것 질문까지 스스로 해냈습니다.</p></div>
+          </div>
+          <p class="case-note">“친절해서 감사하다”는 말과 함께 수업 재개설 요청을 받았습니다. ChatGPT 가입, 스마트폰 앱 설치, AI에게 직접 물어보기까지 함께했습니다.</p>
         </article>
       </div>
 
       <p class="note-line">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01"/><path d="M11 12h1v5h1"/></svg>
-        <span class="note-txt">위 카드는 디자인을 보여 드리기 위한 <strong>예시</strong>입니다. 실제 수강생 이름과 후기는 카페 <strong>수강 후기</strong> 게시판에서 확인하실 수 있어요.</span>
-      </p>
-
-      <h4 style="font-size:16px;font-weight:800;letter-spacing:-.02em;color:var(--ink-2);display:flex;align-items:center;gap:8px;margin:26px 0 12px"><span style="width:6px;height:6px;border-radius:50%;background:var(--ink);display:inline-block"></span>출강 후기</h4>
-
-      <div class="grid g2">
-        <article class="card review">
-          <span class="tag-sample">후기 예시</span>
-          <p class="quotes">어르신 수업이라 걱정했는데, 화면을 크게 띄워 주시고 한 분씩 옆에 와서 같이 눌러 주셔서 다들 한 번씩은 직접 해 보셨어요. 다음 달에도 불러 달라고 했습니다.</p>
-          <div class="who"><span class="av" aria-hidden="true">복</span><span>복지관 출강 · 담당자</span></div>
-        </article>
-        <article class="card review">
-          <span class="tag-sample">후기 예시</span>
-          <p class="quotes">도서관 프로그램으로 신청했는데 준비물 안내부터 수업 자료까지 미리 정리해 주셔서 진행이 편했습니다. 참석자 만족도도 높았어요.</p>
-          <div class="who"><span class="av" aria-hidden="true">도</span><span>도서관 출강 · 담당자</span></div>
-        </article>
-      </div>
-
-      <p class="note-line">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10l9-7 9 7"/><path d="M5 10v10h14V10"/></svg>
-        <span class="note-txt">출강 기록과 현장 사진은 카페 <strong>출강 · 강의 기록</strong> 게시판에 정리해 두었습니다.</span>
+        <span class="note-txt">후기와 수업 사례는 강의 후 설문, 단체 채팅방, 담당자 메시지에서 <strong>이름을 가리고</strong> 그대로 옮겼습니다. 사진에 나오는 수강생 얼굴은 <strong>모자이크</strong> 처리했습니다.</span>
       </p>
 
       <div class="cafe-band">
@@ -1256,10 +1279,8 @@ html.js .reveal.in{opacity:1;transform:none}
       <div class="grid g2">
         <article class="card">
           <div class="book">
-            <div class="cover coral" aria-hidden="true">
-              <span class="c-top">ESSAY · PRACTICAL</span>
-              <span class="c-title">콘텐츠가<br>돈이 되는<br>시대</span>
-              <span class="c-bot">더로드</span>
+            <div class="cover-img">
+              <img src="assets/book_01.jpg" alt="『콘텐츠가 돈이 되는 시대』 책 표지" width="500" height="721" loading="lazy" decoding="async">
             </div>
             <div>
               <h4>『콘텐츠가 돈이 되는 시대』</h4>
@@ -1272,16 +1293,46 @@ html.js .reveal.in{opacity:1;transform:none}
 
         <article class="card">
           <div class="book">
-            <div class="cover violet" aria-hidden="true">
-              <span class="c-top">10인 공저 시집</span>
-              <span class="c-title">인생<br>계절</span>
-              <span class="c-bot">진리북스</span>
+            <div class="cover-img">
+              <img src="assets/book_02.jpg" alt="『인생계절』 시집 표지" width="500" height="747" loading="lazy" decoding="async">
             </div>
             <div>
               <h4>『인생 계절』</h4>
               <p class="meta">진리북스 · 10인 공저 시집</p>
               <p>열 명의 시인이 계절을 주제로 함께 쓴 시집이에요. 그중 제 시 10편이 실려 있습니다. 릴스와 강의 뒤에서 쓰던 마음을 담았어요.</p>
               <div class="tags"><span>시집</span><span>공저</span><span>창작</span></div>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <h4 class="block-title" style="margin-top:30px"><span class="dotn"></span>전자책 · 표지로 먼저 보기</h4>
+
+      <div class="grid g2">
+        <article class="card">
+          <div class="book">
+            <div class="cover-img">
+              <img src="assets/book_03.jpg" alt="『광고비 0원! 하루 10분 SNS 홍보 비법』 전자책 표지" width="582" height="832" loading="lazy" decoding="async">
+            </div>
+            <div>
+              <h4>『광고비 0원! 하루 10분 SNS 홍보 비법』</h4>
+              <p class="meta">작가와 · 전자책 · 2025</p>
+              <p>사장님, 홍보가 어렵게 느껴질 때 보는 책입니다. 하루 10분이면 올릴 수 있는 SNS 홍보 문장과 순서를 담았어요.</p>
+              <div class="tags"><span>전자책</span><span>SNS 홍보</span><span>1인 사장님</span></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="book">
+            <div class="cover-img">
+              <img src="assets/book_04.jpg" alt="『택배를 부르는 마법의 블로그 포스팅』 전자책 표지" width="582" height="832" loading="lazy" decoding="async">
+            </div>
+            <div>
+              <h4>『택배를 부르는 마법의 블로그 포스팅』</h4>
+              <p class="meta">작가와 · 전자책 · 2024</p>
+              <p>시니어와 주부 왕초보를 위해 쓴 블로그 책입니다. 무엇을 쓸지부터 첫 포스팅, 이웃과 소통하는 법까지 따라 하면 됩니다.</p>
+              <div class="tags"><span>전자책</span><span>블로그</span><span>왕초보</span></div>
             </div>
           </div>
         </article>
