@@ -1,7 +1,7 @@
-# 업글미 UPGLE.ME — https://rbh01061121-collab.github.io/upgleme/
+# 업글미 UPGLE.ME — https://upgleme.com/
 # 검색엔진 수집 허용. 사이트맵 위치 안내.
 
 User-agent: *
 Allow: /
 
-Sitemap: https://rbh01061121-collab.github.io/upgleme/sitemap.xml
+Sitemap: https://upgleme.com/sitemap.xml
